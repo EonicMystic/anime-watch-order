@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "demon-slayer", "name": "Demon Slayer", "search": "Kimetsu no Yaiba",
+    "blurb": "Release order is the story order. The one choice is the Mugen Train movie or its TV version.",
+    "story": false,
+    "items": [
+      { "m": ["mugen train", "mugen ressha"], "f": ["MOVIE"], "tag": "Essential", "note": "Pick this or the Mugen Train Arc TV version. Same story; the movie is the original release." },
+      { "m": ["mugen train", "mugen ressha"], "f": ["TV"], "tag": "Alternate", "note": "TV version of the Mugen Train movie, with one extra opening episode about Rengoku. Watch this or the movie, not both." }
+    ]
+  },
+  {
+    "slug": "jujutsu-kaisen", "name": "Jujutsu Kaisen", "search": "Jujutsu Kaisen",
+    "blurb": "Jujutsu Kaisen 0 is a prequel movie. Watch it in release order the first time, after Season 1.",
+    "story": true,
+    "items": [
+      { "m": ["jujutsu kaisen 0"], "f": ["MOVIE"], "tag": "Essential", "note": "Prequel set a year before Season 1. Release order (after Season 1) is the usual recommendation for a first watch." },
+      { "eq": ["jujutsu kaisen"], "f": ["TV"], "tag": "Essential" },
+      { "m": ["jujutsu kaisen season 2", "jujutsu kaisen 2nd season"], "f": ["TV"], "tag": "Essential" },
+      { "m": ["culling game", "shimetsu kaiyuu", "jujutsu kaisen season 3", "jujutsu kaisen 3rd season"], "f": ["TV"], "tag": "Essential" }
+    ]
+  },
+  {
+    "slug": "attack-on-titan", "name": "Attack on Titan", "search": "Shingeki no Kyojin",
+    "blurb": "Release order is the story order. The compilation movies only retell the TV series.",
+    "story": false,
+    "items": [
+      { "m": ["no regrets", "kuinaki sentaku"], "tag": "Optional", "note": "Levi's backstory. Best after Season 2, when it won't spoil anything." }
+    ]
+  },
+  {
+    "slug": "fate", "name": "Fate", "search": "Fate/Zero",
+    "blurb": "Story order starts with the prequel Fate/Zero. Unlimited Blade Works and Heaven's Feel are two different routes through the same war, so watch both.",
+    "story": true,
+    "items": [
+      { "eq": ["fate zero"], "f": ["TV"], "tag": "Essential", "note": "Prequel about the Fourth Holy Grail War, ten years before stay night. Some fans watch it after Unlimited Blade Works instead, because it reveals a few twists." },
+      { "m": ["fate zero 2nd season", "fate zero season 2"], "f": ["TV"], "tag": "Essential" },
+      { "eq": ["fate stay night unlimited blade works"], "f": ["TV"], "tag": "Essential", "note": "The 2014 TV series. Rin's route." },
+      { "m": ["unlimited blade works 2nd season", "unlimited blade works season 2"], "f": ["TV"], "tag": "Essential" },
+      { "m": ["presage flower"], "f": ["MOVIE"], "tag": "Essential", "note": "Heaven's Feel, Sakura's route: the same war going differently." },
+      { "m": ["lost butterfly"], "f": ["MOVIE"], "tag": "Essential" },
+      { "m": ["spring song"], "f": ["MOVIE"], "tag": "Essential" },
+      { "eq": ["fate stay night"], "f": ["TV"], "tag": "Alternate", "note": "2006 adaptation of Saber's route. Optional; older and looser than the newer adaptations." },
+      { "m": ["unlimited blade works"], "f": ["MOVIE"], "tag": "Alternate", "note": "2010 movie that squeezes Rin's route into one film. Skip it if you watch the 2014 series." }
+    ]
+  },
+  {
+    "slug": "monogatari", "name": "Monogatari", "search": "Bakemonogatari",
+    "blurb": "Watch in release order first, starting with Bakemonogatari. The story order below is the commonly recommended in-story timeline for a rewatch.",
+    "story": true,
+    "items": [
+      { "m": ["kizumonogatari i", "tekketsu"], "f": ["MOVIE"], "tag": "Essential", "note": "Earliest in the story: the spring break before Bakemonogatari." },
+      { "m": ["kizumonogatari ii", "nekketsu"], "f": ["MOVIE"], "tag": "Essential" },
+      { "m": ["kizumonogatari iii", "reiketsu"], "f": ["MOVIE"], "tag": "Essential" },
+      { "m": ["nekomonogatari kuro", "nekomonogatari black"], "tag": "Essential", "note": "Golden Week, between Kizumonogatari and Bakemonogatari." },
+      { "eq": ["bakemonogatari"], "tag": "Essential", "note": "Where release order starts." },
+      { "eq": ["nisemonogatari"], "tag": "Essential" },
+      { "m": ["second season"], "tag": "Essential", "note": "Contains Nekomonogatari White, Kabukimonogatari, Otorimonogatari, Onimonogatari and Koimonogatari." },
+      { "eq": ["tsukimonogatari"], "tag": "Essential" },
+      { "eq": ["owarimonogatari"], "tag": "Essential" },
+      { "eq": ["koyomimonogatari"], "tag": "Essential", "note": "Twelve short stories across the whole school year; most fit in earlier." },
+      { "m": ["owarimonogatari ge", "owarimonogatari 2nd season", "owarimonogatari second season"], "tag": "Essential" },
+      { "eq": ["hanamonogatari"], "tag": "Essential", "note": "Set after Araragi graduates, so it goes after Owarimonogatari in the story." },
+      { "m": ["zoku owarimonogatari"], "tag": "Essential" },
+      { "m": ["off monster", "off and monster"], "tag": "Essential" }
+    ]
+  },
+  {
+    "slug": "dragon-ball", "name": "Dragon Ball", "search": "Dragon Ball",
+    "blurb": "Dragon Ball, then Z, then Super. Kai is a shorter recut of Z, and GT is an alternate ending that Super replaced.",
+    "story": true,
+    "items": [
+      { "eq": ["dragon ball"], "f": ["TV"], "tag": "Essential" },
+      { "eq": ["dragon ball z"], "f": ["TV"], "tag": "Essential", "note": "Or watch Dragon Ball Z Kai instead." },
+      { "m": ["dragon ball z kai", "dragon ball kai"], "f": ["TV"], "tag": "Alternate", "note": "Recut of Z with most filler removed and a new dub. Watch this or Z, not both." },
+      { "m": ["daima"], "tag": "Essential", "note": "Set shortly after Z's Majin Buu saga." },
+      { "m": ["battle of gods"], "f": ["MOVIE"], "tag": "Alternate", "note": "Dragon Ball Super's first arc retells this movie. Watch one or the other." },
+      { "m": ["resurrection f", "fukkatsu no f"], "f": ["MOVIE"], "tag": "Alternate", "note": "Dragon Ball Super's second arc retells this movie. Watch one or the other." },
+      { "eq": ["dragon ball super"], "f": ["TV"], "tag": "Essential" },
+      { "m": ["super broly"], "f": ["MOVIE"], "tag": "Essential", "note": "Follows Dragon Ball Super." },
+      { "m": ["super hero"], "f": ["MOVIE"], "tag": "Essential" },
+      { "eq": ["dragon ball gt"], "f": ["TV"], "tag": "Alternate", "note": "Takes place after Z, but Dragon Ball Super replaced it in the story. Optional." }
+    ]
+  },
+  {
+    "slug": "naruto", "name": "Naruto", "search": "Naruto",
+    "blurb": "Naruto, then Shippuden, then Boruto. The Last movie fits just before Shippuden's final episode.",
+    "story": false,
+    "items": [
+      { "m": ["the last naruto the movie"], "f": ["MOVIE"], "tag": "Essential", "note": "Watch before Shippuden's last episode (500), which shows the wedding after it." },
+      { "m": ["boruto naruto the movie"], "f": ["MOVIE"], "tag": "Optional", "note": "Its story is retold in Boruto's episodes 53–66." }
+    ]
+  },
+  {
+    "slug": "steins-gate", "name": "Steins;Gate", "search": "Steins;Gate",
+    "blurb": "Steins;Gate 0 branches off near the end of the first series, so the story order splits the first series in two.",
+    "story": true,
+    "items": [
+      { "eq": ["steins gate"], "f": ["TV"], "tag": "Essential", "sn": "Episodes 1–22 first." },
+      { "m": ["missing link", "divide by zero", "kyoukaimenjou"], "tag": "Essential", "note": "Episode 23β: the alternate episode 23 that leads into Steins;Gate 0." },
+      { "eq": ["steins gate 0"], "f": ["TV"], "tag": "Essential" },
+      { "eq": ["steins gate"], "f": ["TV"], "again": true, "tag": "Essential", "note": "Back to episodes 23–24 for the true ending." },
+      { "m": ["load region", "fuka ryouiki"], "f": ["MOVIE"], "tag": "Essential", "note": "Set after the true ending." }
+    ]
+  },
+  {
+    "slug": "code-geass", "name": "Code Geass", "search": "Code Geass",
+    "blurb": "R1, then R2. The 2019 movie Lelouch of the Re;surrection follows the recap movie trilogy, which changes one key event.",
+    "story": false,
+    "items": [
+      { "m": ["resurrection", "fukkatsu no lelouch"], "f": ["MOVIE"], "tag": "Essential", "note": "Continues from the recap movie trilogy, not the TV ending. Watch at least the third recap movie first, or read what it changes." },
+      { "m": ["kodou", "awakening", "handou", "transgression", "oudou", "glorification"], "f": ["MOVIE"], "tag": "Optional", "note": "Recap movie trilogy. Mostly retells R1 and R2, but sets up Lelouch of the Re;surrection." }
+    ]
+  }
+]
