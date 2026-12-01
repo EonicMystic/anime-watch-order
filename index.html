@@ -163,6 +163,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .bx.done{background:color-mix(in srgb,var(--c) 20%,var(--bg))}
 .bx.done b::before{content:"✓ ";color:var(--c)}
 .bx.next{box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 40%,transparent)}
+.bd-more{margin-top:18px}.bd-more .label{margin-bottom:8px}.bd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.bd-grid .bx{width:100%}
 .bd-legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted);margin-top:10px}
 .sw{display:inline-block;width:18px;height:0;border-top:2.5px solid var(--good);vertical-align:middle;margin-right:3px}
 .sw.dashed{border-top-style:dashed;border-color:var(--warn)}
@@ -215,10 +216,10 @@ async function search(q) {
 
 /* ---------- franchise crawl ----------
  * Starting from one show, follow AniList's links (sequels, prequels, side stories, spin-offs, alternate versions,
- * recaps) to collect the whole franchise, up to 150 entries. Character crossovers and "other" links are skipped,
+ * recaps) to collect the whole franchise, up to 300 entries. Character crossovers and "other" links are skipped,
  * since they lead into unrelated franchises. Cached on this device for a week. */
 const FOLLOW = ["PREQUEL", "SEQUEL", "PARENT", "SIDE_STORY", "SPIN_OFF", "ALTERNATIVE", "SUMMARY", "COMPILATION", "CONTAINS"];
-const MAX_NODES = 150;
+const MAX_NODES = 300;
 function nodeOf(m) {
   const sd = m.startDate || {};
   return { id: m.id, malId: m.idMal || null, english: m.title.english, romaji: m.title.romaji, title: m.title.english || m.title.romaji,
@@ -226,10 +227,58 @@ function nodeOf(m) {
     start: sd.year ? [sd.year, sd.month || 12, sd.day || 31] : null, exact: !!(sd.year && sd.month && sd.day), cover: m.coverImage && m.coverImage.medium, url: m.siteUrl, edges: [],
     streams: (m.externalLinks || []).filter(l => l.type === "STREAMING" && l.site).map(l => ({ site: l.site, url: l.url })) };
 }
+/* Crossovers and collaborations aren't part of either franchise's story, so they never join two timelines.
+ * 1. Confirmed crossover entries (by MyAnimeList ID, checked by hand): the franchise ends at them. They're listed as
+ *    crossovers, but nothing past them is followed.
+ * 2. Confirmed show-to-show links from collaboration episodes inside a regular series (Toriko's crossover episodes
+ *    with One Piece and Dragon Ball Z): those links are ignored.
+ * 3. A safety net for ones not on the lists: an entry that's a side story or spin-off of two different shows, and is
+ *    the only thing joining your franchise to another TV series, is treated the same way. */
+const CROSSOVER_MAL = new Set([
+  6115, 18429,               // Lupin III vs. Detective Conan (special, movie)
+  53109,                     // Lupin III vs. Cat's Eye
+  1369,                      // Detective Conan OVA 01: Conan vs. Kid vs. Yaiba
+  18393,                     // Fairy Tail x Rave
+  38472, 39988, 61851, 41567, 39993, // Isekai Quartet (seasons 1–3, movie, PVs)
+  10012, 12187, 15927,       // Carnival Phantasm (Fate × Tsukihime × Kara no Kyoukai)
+  44248,                     // Fate/Grand Carnival
+  3898,                      // Mazinger Z vs. Devilman
+  31050,                     // Cyborg 009 VS Devilman
+  2692,                      // CB Chara Go Nagai World
+  4385, 4386,                // Great Mazinger vs. Getter Robo (and Getter Robo G)
+  3481,                      // Grendizer, Getter Robo G, Great Mazinger: Kessen! Daikaijuu
+  12885,                     // Dynamic Super Robots Soushingekki
+  6951,                      // Yu-Gi-Oh! 3D Bonds Beyond Time (Duel Monsters × GX × 5D's)
+]);
+const BLOCKED_PAIRS = new Set(["10033-21", "10033-813"].flatMap(p => { const [a, b] = p.split("-"); return [`${a}-${b}`, `${b}-${a}`]; })); // Toriko ↔ One Piece, Toriko ↔ Dragon Ball Z
+function pruneCrossovers(nodes, seedId) {
+  if (!nodes[seedId]) return;
+  const ids = Object.keys(nodes).map(Number), adj = {};
+  ids.forEach(id => adj[id] = new Set());
+  for (const n of Object.values(nodes)) for (const [, id] of n.edges) if (nodes[id]) { adj[n.id].add(id); adj[id].add(n.id); }
+  const above = {}; ids.forEach(id => above[id] = new Set());
+  for (const n of Object.values(nodes)) for (const [t, id] of n.edges) {
+    if (!nodes[id]) continue;
+    if (t === "PARENT") above[n.id].add(id);
+    if (t === "SIDE_STORY" || t === "SPIN_OFF") above[id].add(n.id);
+  }
+  const cand = new Set(ids.filter(id => id !== seedId && above[id].size >= 2));
+  if (!cand.size) return;
+  const reach = new Set([seedId]), st = [seedId];
+  while (st.length) { const a = st.pop(); for (const b of adj[a]) if (!cand.has(b) && !reach.has(b)) { reach.add(b); st.push(b); } }
+  const cut = ids.filter(id => !cand.has(id) && !reach.has(id));
+  // Only cut when what's past it is clearly another franchise, with a TV series of its own.
+  if (!cut.some(id => MAIN_FORMATS.includes(nodes[id].format))) return;
+  const keep = new Set([...cand].filter(id => [...adj[id]].some(x => reach.has(x))));
+  const cutSet = new Set(cut), bridged = [...keep].filter(id => [...adj[id]].some(x => cutSet.has(x)));
+  for (const id of ids) if (!reach.has(id) && !keep.has(id)) delete nodes[id];
+  for (const id of bridged) nodes[id].crossover = true;
+  for (const n of Object.values(nodes)) n.edges = n.edges.filter(([, id]) => nodes[id]);
+}
 async function crawl(seedId) {
-  const key = "wo3:graph:" + seedId, cached = store.get(key, null);
+  const key = "wo5:graph:" + seedId, cached = store.get(key, null);
   if (cached && Date.now() - cached.at < 7 * 864e5) return cached;
-  const nodes = {}, seen = new Set([seedId]);
+  const nodes = {}, seen = new Set([seedId]), shallow = new Set();
   let frontier = [seedId], truncated = false, round = 0;
   while (frontier.length) {
     if (Object.keys(nodes).length >= MAX_NODES) { truncated = true; break; }
@@ -237,18 +286,26 @@ async function crawl(seedId) {
     status(`Collecting the franchise… ${Object.keys(nodes).length + batch.length} entries so far`);
     if (round++) await sleep(700);
     const d = await gql(`query ($ids: [Int]) { Page(perPage: 25) { media(id_in: $ids, type: ANIME) { ${FIELDS}
-      relations { edges { relationType(version: 2) node { id type format } } } } } }`, { ids: batch });
+      relations { edges { relationType(version: 2) node { id idMal type format } } } } } }`, { ids: batch });
     for (const m of d.Page.media) {
       const n = nodes[m.id] = nodeOf(m);
+      // The franchise ends at a confirmed crossover: list it, but don't follow it into the other franchise.
+      // (If you searched the crossover itself, show what it connects to, one step out.)
+      if (CROSSOVER_MAL.has(m.idMal)) n.crossover = true;
+      const stop = (n.crossover && m.id !== seedId) || shallow.has(m.id);
       for (const e of (m.relations && m.relations.edges) || []) {
         if (!FOLLOW.includes(e.relationType) || e.node.type !== "ANIME" || e.node.format === "MUSIC") continue;
+        if (m.idMal && e.node.idMal && BLOCKED_PAIRS.has(`${m.idMal}-${e.node.idMal}`)) continue;
+        if (CROSSOVER_MAL.has(e.node.idMal) && n.crossover) { n.edges.push([e.relationType, e.node.id]); if (!seen.has(e.node.id)) { seen.add(e.node.id); frontier.push(e.node.id); } continue; }
         n.edges.push([e.relationType, e.node.id]);
-        if (!seen.has(e.node.id)) { seen.add(e.node.id); frontier.push(e.node.id); }
+        if (stop) continue;
+        if (!seen.has(e.node.id)) { seen.add(e.node.id); frontier.push(e.node.id); if (n.crossover && m.id === seedId) shallow.add(e.node.id); }
       }
     }
   }
   // Drop links to entries we didn't fetch (past the limit).
   for (const n of Object.values(nodes)) n.edges = n.edges.filter(([, id]) => nodes[id]);
+  pruneCrossovers(nodes, seedId);
   const g = { at: Date.now(), seed: seedId, nodes, truncated };
   store.set(key, g);
   return g;
@@ -274,7 +331,8 @@ function analyze(g) {
   }
   // Main story: everything joined to the root by sequel/prequel links.
   const main = new Set([root.id]), stack = [root];
-  while (stack.length) { const n = stack.pop(); for (const x of linked(n, ["SEQUEL", "PREQUEL"])) if (!main.has(x.id)) { main.add(x.id); stack.push(x); } }
+  // Crossovers never join the main story, even when AniList links them as a sequel.
+  while (stack.length) { const n = stack.pop(); for (const x of linked(n, ["SEQUEL", "PREQUEL"])) if (!main.has(x.id) && !(x.crossover && x.id !== g.seed)) { main.add(x.id); stack.push(x); } }
   // Incoming links, so each entry knows how the rest of the franchise points at it.
   const incoming = {}; ids.forEach(id => incoming[id] = []);
   for (const n of Object.values(N)) for (const [t, id] of n.edges) incoming[id].push([t, n.id]);
@@ -286,6 +344,7 @@ function analyze(g) {
     else if (types.has("ALTERNATIVE") && !types.has("SIDE_STORY") && !types.has("SPIN_OFF")) n.tag = "Alternate";
     else n.tag = "Optional";
     n.why = n.tag === "Skippable" ? "Recap of episodes you've seen" : n.tag === "Alternate" ? "Another version of the same story" : n.tag === "Optional" ? (types.has("SPIN_OFF") ? "Spin-off" : "Side story") : "";
+    if (n.crossover && n.id !== g.seed) { n.tag = "Optional"; n.why = "Crossover with another franchise, not part of either timeline"; }
     n.note = "";
   }
   return { root, main };
@@ -478,34 +537,49 @@ function mapView(all) {
   let segs;
   if (map) segs = map;
   else {
-    // One path: essential entries in the order being shown.
+    // One path: the essential entries being shown, in the current order.
     const order = (cur.shown || []).filter(n => n.tag === "Essential");
-    if (!order.length) return `<div class="msg">No main story to draw.</div>`;
-    segs = [{ type: "line", steps: order.map(n => ({ id: n.id })) }];
+    segs = order.length ? [{ type: "line", steps: order.map(n => ({ id: n.id })) }] : [];
   }
   const nodeOfStep = st => st.id ? cur.g.nodes[st.id] : resolveStep(st);
+  const placed = new Set();
+  // A step shows when it matched an entry that passes the Show filter, or when it's a label-only step that isn't optional.
+  const stepsOf = list => list.map(st => [st, nodeOfStep(st)]).filter(([st, n]) => { if (n) placed.add(n.id); return n ? visible(n) : !st.if; });
+  const hiddenNote = `<div class="bd-end">Hidden by the Show filter. Pick Everything to see it.</div>`;
   let html = "", lane = 0;
   segs.forEach((sg, si) => {
-    if (sg.text) html += `<div class="bd-text">${esc(sg.text)}</div>`;
     if (sg.type === "line") {
-      const steps = sg.steps.map(st => [st, nodeOfStep(st)]).filter(([st, n]) => n || !st.if);
+      const steps = stepsOf(sg.steps); if (!steps.length) return;
+      if (sg.text) html += `<div class="bd-text">${esc(sg.text)}</div>`;
       html += `<div class="bd-line" data-seg="${si}">${steps.map(([st, n]) => boxHtml(st, n, "good", false)).join("")}</div>`;
     } else if (sg.type === "split") {
+      if (sg.text) html += `<div class="bd-text">${esc(sg.text)}</div>`;
       html += `<div class="bd-split" data-seg="${si}" style="--n:${sg.paths.length}">${sg.paths.map(P => {
         const color = P.color || LANE_COLORS[(lane++) % LANE_COLORS.length];
-        const steps = P.steps.map(st => [st, nodeOfStep(st)]).filter(([st, n]) => n || !st.if);
+        const steps = stepsOf(P.steps), hid = !steps.length && P.steps.length;
         return `<div class="bd-lane ${P.end ? "ends" : ""} ${P.alt ? "alt" : ""}" style="--c:var(--${color})" data-color="${color}"><div class="bd-h">${esc(P.name)}${P.sub ? `<small>${esc(P.sub)}</small>` : ""}</div>
-          ${steps.map(([st, n]) => boxHtml(st, n, color, P.alt)).join("")}${P.endText ? `<div class="bd-end">${esc(P.endText)}</div>` : ""}</div>`;
+          ${steps.map(([st, n]) => boxHtml(st, n, color, P.alt)).join("")}${hid ? hiddenNote : ""}${P.endText ? `<div class="bd-end">${esc(P.endText)}</div>` : ""}</div>`;
       }).join("")}</div>`;
     } else if (sg.type === "side") {
       const color = sg.color || "warn";
-      const steps = sg.steps.map(st => [st, nodeOfStep(st)]).filter(([st, n]) => n || !st.if);
+      const steps = stepsOf(sg.steps);
       if (!steps.length) return;
+      if (sg.text) html += `<div class="bd-text">${esc(sg.text)}</div>`;
       html += `<div class="bd-side" data-seg="${si}"><div class="bd-lane alt side" style="--c:var(--${color})" data-color="${color}"><div class="bd-h">${esc(sg.name || "Optional")}${sg.sub ? `<small>${esc(sg.sub)}</small>` : ""}</div>${steps.map(([st, n]) => boxHtml(st, n, color, true)).join("")}</div></div>`;
     }
   });
-  const legend = map ? `<div class="bd-legend"><span><span class="sw solid"></span> main path</span><span><span class="sw dashed"></span> optional or alternate</span><span>✓ watched · glow = up next</span></div>` : "";
-  return `<div class="bd" id="bd">${html}</div>${legend}`;
+  // Everything else in the franchise that the filter lets through, grouped by label, in the current order.
+  const extra = (cur.shown || []).filter(n => !placed.has(n.id));
+  const GROUPS = [["Essential", "Other main entries", "good"], ["Optional", "Side stories, spin-offs and crossovers", "accent"], ["Alternate", "Other versions", "warn"], ["Skippable", "Recaps", "muted"]];
+  let more = "";
+  for (const [tag, label, color] of GROUPS) {
+    const list = extra.filter(n => n.tag === tag); if (!list.length) continue;
+    more += `<div class="bd-more"><div class="label">${esc(label)} <span class="sm-note">(${list.length})</span></div><div class="bd-grid">${list.map(n => boxHtml({ sub: [FORMAT[n.format] || n.format, n.status === "NOT_YET_RELEASED" ? whenOf(n) : yearOf(n), n.episodes > 1 ? `${n.episodes} eps` : ""].filter(Boolean).join(" · ") + (n.why ? ` · ${n.why}` : "") }, n, color, tag !== "Essential")).join("")}</div></div>`;
+  }
+  const hidden = Object.values(cur.g.nodes).filter(n => !visible(n)).length;
+  const foot = hidden ? `<p class="sm-note" style="margin:10px 0 0">${hidden} more ${hidden === 1 ? "entry is" : "entries are"} hidden by the Show filter. Pick Everything to see ${hidden === 1 ? "it" : "them all"}.</p>` : "";
+  const legend = html ? `<div class="bd-legend"><span><span class="sw solid"></span> main path</span><span><span class="sw dashed"></span> optional or alternate</span><span>✓ watched · glow = up next</span></div>` : "";
+  return `${html ? `<div class="bd" id="bd">${html}</div>` : `<div class="msg">No main story to draw.</div>`}${legend}${more}${foot}`;
 }
 // Draw the arrows once the boxes are on the page: each segment connects from the end(s) of the one before.
 function drawBranches() {
@@ -613,7 +687,7 @@ function renderFranchiseInner() {
       <button class="btn sm" id="refresh" title="Check AniList again for new entries">Refresh</button>
     </div>
     <div class="legend"><span><span class="tag Essential">Essential</span> main story</span><span><span class="tag Optional">Optional</span> side stories, spin-offs</span><span><span class="tag Skippable">Skippable</span> recaps</span><span><span class="tag Alternate">Alternate</span> another version of the same story</span></div>
-    ${viewMode === "map" ? `<div class="panel">${mapView(all)}${fr && fr.F.map ? "" : `<p class="sm-note" style="margin:10px 0 0">This franchise runs in one line. Optional entries, recaps and other versions are in the List view.</p>`}</div>`
+    ${viewMode === "map" ? `<div class="panel">${mapView(all)}</div>`
       : `<div class="list">${rows || `<div class="msg">Nothing to show with this filter. Try Everything.</div>`}${extraRows ? `<div class="sep">Not part of the story order</div>${extraRows}` : ""}</div>`}`;
 }
 async function openShow(id) {
@@ -659,7 +733,7 @@ $("out").addEventListener("click", async ev => {
     for (let i = 0; i < list.length; i++) { aa.textContent = `Adding ${i + 1} of ${list.length}…`; await T.set(list[i].id, { status: "PLANNING" }, mediaOf(list[i])); await sleep(250); }
     renderFranchise(); return;
   }
-  if (ev.target.closest("#refresh") && cur) { try { localStorage.removeItem("wo3:graph:" + cur.g.seed); } catch (e) {} openShow(cur.g.seed); return; }
+  if (ev.target.closest("#refresh") && cur) { try { localStorage.removeItem("wo5:graph:" + cur.g.seed); } catch (e) {} openShow(cur.g.seed); return; }
   const a = ev.target.closest("[data-add]");
   if (a && cur && TR()) {
     const n = cur.g.nodes[a.dataset.add]; if (!n) return;
