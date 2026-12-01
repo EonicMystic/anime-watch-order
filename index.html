@@ -25,17 +25,17 @@
 <style>
 :root{
   --bg:#f3f5f9; --surface:#ffffff; --ink:#141a2b; --muted:#5b6478; --line:#dde2ec;
-  --accent:#2f5bea; --accent-soft:#e6ecfd; --snow:#eaf0fb; --good:#1f8a4c; --good-soft:#e3f4ea; --warn:#b4560f; --warn-soft:#fbeee2; --tba:#8a93a6;
+  --accent:#2f5bea; --accent-soft:#e6ecfd; --snow:#eaf0fb; --good:#1f8a4c; --good-soft:#e3f4ea; --warn:#b4560f; --warn-soft:#fbeee2; --tba:#8a93a6; --pink:#b8407f; --teal:#0f8a8a;
   --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
   --body:"Inter",ui-sans-serif,system-ui,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0e121c; --surface:#161c2a; --ink:#e8ecf5; --muted:#99a2b8; --line:#273047;
-  --accent:#7d9bff; --accent-soft:#1f2a4a; --snow:#141b2c; --good:#5fd08f; --good-soft:#163323; --warn:#f0a35e; --warn-soft:#3a2614; --tba:#7f88a0; color-scheme:dark}}
+  --accent:#7d9bff; --accent-soft:#1f2a4a; --snow:#141b2c; --good:#5fd08f; --good-soft:#163323; --warn:#f0a35e; --warn-soft:#3a2614; --tba:#7f88a0; --pink:#e58fc3; --teal:#4fd1c5; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0e121c; --surface:#161c2a; --ink:#e8ecf5; --muted:#99a2b8; --line:#273047;
-  --accent:#7d9bff; --accent-soft:#1f2a4a; --snow:#141b2c; --good:#5fd08f; --good-soft:#163323; --warn:#f0a35e; --warn-soft:#3a2614; --tba:#7f88a0; color-scheme:dark}
+  --accent:#7d9bff; --accent-soft:#1f2a4a; --snow:#141b2c; --good:#5fd08f; --good-soft:#163323; --warn:#f0a35e; --warn-soft:#3a2614; --tba:#7f88a0; --pink:#e58fc3; --teal:#4fd1c5; color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html,body{margin:0}
@@ -126,6 +126,46 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .score{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 8px;font-size:12.5px}
 .chk{font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .card.yf span{display:block}
+.plan{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13.5px;color:var(--muted)}
+.plan b{color:var(--ink)}
+.plan select{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 8px;font-size:13px}
+.fixrow{font-size:12.5px}
+.fixrow a{color:var(--muted)}
+.coming{display:grid;gap:12px}
+.cn{display:grid;gap:3px;padding-top:10px;border-top:1px solid var(--line)}
+.coming .label+.cn{border-top:0;padding-top:0}
+.cn-t{font-weight:600}
+.cn-t a{color:inherit;text-decoration:none}
+.cn-c{font-size:13px;color:var(--muted)}
+.cn-c b{color:var(--ink)}
+.cn .ok{color:var(--good);font-weight:600}
+.btn.on{border-color:var(--accent);color:var(--accent)}
+.sm-note{font-size:12.5px;color:var(--muted)}
+.bd{position:relative;display:grid;gap:22px;padding:4px 0}
+.bd-svg{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.bd-text{text-align:center;font-size:12.5px;color:var(--muted);font-weight:600;margin:-6px auto -8px;max-width:46ch;position:relative;z-index:1;background:var(--surface);padding:4px 10px;border-radius:8px}
+.bd-line{display:flex;flex-direction:column;align-items:center;gap:22px;position:relative;z-index:1}
+.bd-line .bx{width:min(100%,280px)}
+.bd-split{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;position:relative;z-index:1;margin-top:18px}
+.bd-lane{display:flex;flex-direction:column;align-items:center;gap:22px}
+.bd-lane .bx{width:100%;max-width:240px}
+.bd-h{font:700 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;text-align:center;color:var(--c);background:var(--surface);padding:0 4px;margin-bottom:-8px}
+.bd-h small{display:block;font:500 11px var(--body);letter-spacing:0;text-transform:none;color:var(--muted);margin-top:1px}
+.bd-end{font-size:11.5px;color:var(--muted);text-align:center;margin-top:-10px}
+.bd-side{display:flex;justify-content:flex-end;position:relative;z-index:1;margin-top:26px}
+.bd-side .bd-lane{width:52%}
+.bx{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1.5px solid var(--c);border-radius:10px;padding:7px 9px;text-align:center;box-sizing:border-box}
+.bx.dash{border-style:dashed}
+.bx b{display:block;font-size:12.5px;line-height:1.25;font-weight:600}
+.bx span{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.bx i{display:block;font-style:normal;font-size:11px;color:var(--ink);margin-top:3px;opacity:.85}
+.bx em{display:block;font-style:normal;font:600 10.5px var(--mono);text-transform:uppercase;color:var(--c);margin-top:3px}
+.bx.done{background:color-mix(in srgb,var(--c) 20%,var(--bg))}
+.bx.done b::before{content:"✓ ";color:var(--c)}
+.bx.next{box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 40%,transparent)}
+.bd-legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--muted);margin-top:10px}
+.sw{display:inline-block;width:18px;height:0;border-top:2.5px solid var(--good);vertical-align:middle;margin-right:3px}
+.sw.dashed{border-top-style:dashed;border-color:var(--warn)}
 footer{font-size:12.5px;color:var(--muted)}
 footer a{color:var(--accent)}
 @media (max-width:480px){.item{grid-template-columns:22px 40px minmax(0,1fr);gap:8px;padding:11px 12px}.item img,.item .ph{width:40px;height:56px}}
@@ -183,11 +223,11 @@ function nodeOf(m) {
   const sd = m.startDate || {};
   return { id: m.id, malId: m.idMal || null, english: m.title.english, romaji: m.title.romaji, title: m.title.english || m.title.romaji,
     format: m.format, episodes: m.episodes || null, duration: m.duration || null, status: m.status, season: m.season, seasonYear: m.seasonYear,
-    start: sd.year ? [sd.year, sd.month || 12, sd.day || 31] : null, cover: m.coverImage && m.coverImage.medium, url: m.siteUrl, edges: [],
+    start: sd.year ? [sd.year, sd.month || 12, sd.day || 31] : null, exact: !!(sd.year && sd.month && sd.day), cover: m.coverImage && m.coverImage.medium, url: m.siteUrl, edges: [],
     streams: (m.externalLinks || []).filter(l => l.type === "STREAMING" && l.site).map(l => ({ site: l.site, url: l.url })) };
 }
 async function crawl(seedId) {
-  const key = "wo2:graph:" + seedId, cached = store.get(key, null);
+  const key = "wo3:graph:" + seedId, cached = store.get(key, null);
   if (cached && Date.now() - cached.at < 7 * 864e5) return cached;
   const nodes = {}, seen = new Set([seedId]);
   let frontier = [seedId], truncated = false, round = 0;
@@ -257,6 +297,8 @@ const franchisesReady = fetch("franchises.json", { cache: "no-cache" }).then(r =
 const titlesOf = n => [norm(n.english), norm(n.romaji)].filter(Boolean);
 function itemMatches(it, n) {
   if (it.f && !it.f.includes(n.format)) return 0;
+  // Optional year range, for versions with the same title (Dororo 1969 vs 2019).
+  if (it.y && (!n.start || n.start[0] === 9999 || n.start[0] < it.y[0] || n.start[0] > it.y[1])) return 0;
   const ts = titlesOf(n);
   if (it.eq && it.eq.some(k => ts.includes(k))) return 1000;
   // Contains-match: the closer the title is to the key, the better (so "Dragon Ball Z Kai" beats "...Kai: The Final Chapters").
@@ -362,7 +404,171 @@ function itemRow(n, i, note, isNext) {
       ${watchLine(n)}${noteHtml}
       <div class="mine">${isNext ? `<span class="upnext">Up next for you</span>` : ""}${trackerBits(n)}</div></div></div>`;
 }
+/* ---------- planner, coming next, map, suggest a fix ---------- */
+// Pace and Skip filler are shared with the anime tracker's settings.
+const trPref = (k, d) => { try { const v = localStorage.getItem("tracker:pref:" + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+const setTrPref = (k, v) => { try { localStorage.setItem("tracker:pref:" + k, JSON.stringify(v)); } catch (e) {} };
+let viewMode = store.get("wo:view", "list");
+let SEASONS = null;  // the schedule's current and next seasons, for Follow buttons
+function entryOf(n) { const T = TR(); return T && T.entry ? T.entry(n.id) || (n.malId ? T.entry(-n.malId) : null) : null; }
+// Minutes still to watch for one entry, after your tracker progress (and filler, if you skip it).
+function leftMin(n) {
+  const e = entryOf(n); if (e && e.status === "COMPLETED") return 0;
+  const eps = n.episodes || (n.format === "MOVIE" ? 1 : 0), done = e ? Math.min(e.progress || 0, eps) : 0;
+  let left = eps - done;
+  if (trPref("skipFiller", false)) { const T = TR(), f = T && T.cachedFiller ? T.cachedFiller(n.malId) : null; if (f) for (const x of f.filler.concat(f.recap)) if (x > done && x <= eps) left--; }
+  return Math.max(0, left) * (n.duration || (n.format === "MOVIE" ? 100 : 24));
+}
+const fmtDate = d => d.toLocaleDateString("en-US", { month: "short", day: "numeric", ...(d.getFullYear() !== new Date().getFullYear() ? { year: "numeric" } : {}) });
+// "40 h left · done by Mar 4 at [3 episodes a day]" for what's showing (a movie counts by its length).
+function planLine(list) {
+  const pace = trPref("pace", 2), mins = list.filter(n => n.status !== "NOT_YET_RELEASED").reduce((s, n) => s + leftMin(n), 0);
+  const sel = `<select id="pace" aria-label="Your pace">${[1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20].map(v => `<option value="${v}" ${v === pace ? "selected" : ""}>${v} episode${v === 1 ? "" : "s"} a day</option>`).join("")}</select>`;
+  if (!mins) return `<div class="plan"><span>✓ Nothing left to watch in this view.</span></div>`;
+  const days = Math.ceil(mins / (pace * 24));
+  return `<div class="plan"><span><b>${fmtH(mins)}</b> left${trPref("skipFiller", false) ? " skipping filler" : ""}</span><span>Done by <b>${fmtDate(new Date(Date.now() + days * 864e5))}</b> at</span>${sel}</div>`;
+}
+const whenOf = n => n.status === "RELEASING" ? "Airing now" : n.exact ? fmtDate(new Date(n.start[0], n.start[1] - 1, n.start[2])) : n.season && n.seasonYear ? `${SEAS[n.season]} ${n.seasonYear}` : n.seasonYear || (n.start ? n.start[0] : "") || "Announced";
+function onSchedule(n) {
+  const T = TR(); if (!SEASONS || !T || !T.scheduleId) return null;
+  for (const se of SEASONS) { const s = se.shows.find(s => s.id === n.id || (n.malId && s.malId === n.malId)); if (s) return { key: se.key, label: se.label, sid: T.scheduleId(s) }; }
+  return null;
+}
+// Upcoming and airing entries, each with the essential entries you still need to watch before it.
+function comingNext(all) {
+  const up = all.filter(n => n.status === "NOT_YET_RELEASED" || n.status === "RELEASING").sort((a, b) => startKey(a) - startKey(b));
+  if (!up.length) return "";
+  const T = TR(), tracked = !!(T && T.entry);
+  const rows = up.slice(0, 4).map(u => {
+    const before = all.filter(n => n !== u && n.tag === "Essential" && n.status === "FINISHED" && startKey(n) < startKey(u) && !isDone(n)).sort((a, b) => startKey(a) - startKey(b));
+    const mins = before.reduce((s, n) => s + leftMin(n), 0);
+    const names = before.slice(0, 3).map(n => esc(n.title)).join(", ") + (before.length > 3 ? ` and ${before.length - 3} more` : "");
+    const sc = onSchedule(u), following = sc && T.isFollowing(sc.key, sc.sid);
+    const follow = sc ? `<button class="btn sm ${following ? "on" : ""}" data-follow="${esc(sc.key)}" data-sid="${esc(sc.sid)}">${following ? "✓ Following" : "+ Follow"} on schedule</button>` : "";
+    const catchup = before.length ? `To catch up first: <b>${before.length}</b> ${before.length === 1 ? "entry" : "entries"} · <b>${fmtH(mins)}</b> — ${names}` : tracked ? `<span class="ok">✓ You're caught up for this one</span>` : "Nothing to watch before it";
+    return `<div class="cn"><div class="cn-t"><a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.title)}</a> <span class="tag ${u.tag}">${u.tag}</span></div>
+      <div class="meta"><span>${esc(FORMAT[u.format] || u.format || "")}</span><span><b>${esc(String(whenOf(u)))}</b></span></div>
+      <div class="cn-c">${catchup}</div>${follow || trackerBits(u) ? `<div class="mine">${follow}${trackerBits(u)}</div>` : ""}</div>`;
+  }).join("");
+  return `<section class="panel coming"><div class="label">Coming next</div>${rows}${up.length > 4 ? `<div class="sm-note">and ${up.length - 4} more upcoming</div>` : ""}</section>`;
+}
+/* ---------- branch diagram ----------
+ * Hand-picked franchises can describe their shape as segments in franchises.json ("map"):
+ *   line  — entries watched one after another
+ *   split — the story divides into paths (routes, remakes, separate versions), shown side by side
+ *   side  — an optional detour off the main path (a recut, an old ending), dashed
+ * After a split, the next line joins every path that doesn't say "end": true.
+ * Franchises without a map get one path: their essential entries in the current order. */
+const LANE_COLORS = ["good", "accent", "pink", "warn", "teal"];
+function resolveStep(st) {
+  let best = null, bs = 0;
+  for (const n of Object.values(cur.g.nodes)) { const sc = itemMatches(st, n); if (sc > bs) { bs = sc; best = n; } }
+  return best;
+}
+function boxHtml(st, n, color, dashed) {
+  const T = TR(), e = n ? entryOf(n) : null, done = !!(e && e.status === "COMPLETED");
+  const title = n ? n.title : st.label || "?";
+  const sub = st.sub || (n ? [FORMAT[n.format] || n.format, n.status === "NOT_YET_RELEASED" ? whenOf(n) : yearOf(n), n.episodes > 1 ? `${n.episodes} eps` : ""].filter(Boolean).join(" · ") : "");
+  const prog = e && !done && e.status !== "PLANNING" ? `<em>${esc(T.LABELS[e.status])} ${e.progress || 0}/${e.episodes || n.episodes || "?"}</em>` : "";
+  const inner = `<b>${esc(title)}</b>${sub ? `<span>${esc(String(sub))}</span>` : ""}${st.note ? `<i>${esc(st.note)}</i>` : ""}${prog}`;
+  return `<${n ? `a href="${esc(n.url)}" target="_blank" rel="noopener"` : "div"} class="bx ${done ? "done" : ""} ${dashed ? "dash" : ""}" data-nid="${n ? n.id : ""}" style="--c:var(--${color})">${inner}</${n ? "a" : "div"}>`;
+}
+function mapView(all) {
+  const map = cur.fr && cur.fr.F.map;
+  let segs;
+  if (map) segs = map;
+  else {
+    // One path: essential entries in the order being shown.
+    const order = (cur.shown || []).filter(n => n.tag === "Essential");
+    if (!order.length) return `<div class="msg">No main story to draw.</div>`;
+    segs = [{ type: "line", steps: order.map(n => ({ id: n.id })) }];
+  }
+  const nodeOfStep = st => st.id ? cur.g.nodes[st.id] : resolveStep(st);
+  let html = "", lane = 0;
+  segs.forEach((sg, si) => {
+    if (sg.text) html += `<div class="bd-text">${esc(sg.text)}</div>`;
+    if (sg.type === "line") {
+      const steps = sg.steps.map(st => [st, nodeOfStep(st)]).filter(([st, n]) => n || !st.if);
+      html += `<div class="bd-line" data-seg="${si}">${steps.map(([st, n]) => boxHtml(st, n, "good", false)).join("")}</div>`;
+    } else if (sg.type === "split") {
+      html += `<div class="bd-split" data-seg="${si}" style="--n:${sg.paths.length}">${sg.paths.map(P => {
+        const color = P.color || LANE_COLORS[(lane++) % LANE_COLORS.length];
+        const steps = P.steps.map(st => [st, nodeOfStep(st)]).filter(([st, n]) => n || !st.if);
+        return `<div class="bd-lane ${P.end ? "ends" : ""} ${P.alt ? "alt" : ""}" style="--c:var(--${color})" data-color="${color}"><div class="bd-h">${esc(P.name)}${P.sub ? `<small>${esc(P.sub)}</small>` : ""}</div>
+          ${steps.map(([st, n]) => boxHtml(st, n, color, P.alt)).join("")}${P.endText ? `<div class="bd-end">${esc(P.endText)}</div>` : ""}</div>`;
+      }).join("")}</div>`;
+    } else if (sg.type === "side") {
+      const color = sg.color || "warn";
+      const steps = sg.steps.map(st => [st, nodeOfStep(st)]).filter(([st, n]) => n || !st.if);
+      if (!steps.length) return;
+      html += `<div class="bd-side" data-seg="${si}"><div class="bd-lane alt side" style="--c:var(--${color})" data-color="${color}"><div class="bd-h">${esc(sg.name || "Optional")}${sg.sub ? `<small>${esc(sg.sub)}</small>` : ""}</div>${steps.map(([st, n]) => boxHtml(st, n, color, true)).join("")}</div></div>`;
+    }
+  });
+  const legend = map ? `<div class="bd-legend"><span><span class="sw solid"></span> main path</span><span><span class="sw dashed"></span> optional or alternate</span><span>✓ watched · glow = up next</span></div>` : "";
+  return `<div class="bd" id="bd">${html}</div>${legend}`;
+}
+// Draw the arrows once the boxes are on the page: each segment connects from the end(s) of the one before.
+function drawBranches() {
+  const bd = $("bd"); if (!bd) return;
+  bd.querySelectorAll("svg.bd-svg").forEach(x => x.remove());
+  const box = bd.getBoundingClientRect(), R = el => { const b = el.getBoundingClientRect(); return { x: b.left - box.left + b.width / 2, l: b.left - box.left, r: b.right - box.left, t: b.top - box.top, b: b.bottom - box.top }; };
+  const paths = [], arrow = (d, color, dashed) => paths.push(`<path d="${d}" stroke="var(--${color})" stroke-width="2.5" fill="none" ${dashed ? 'stroke-dasharray="5 5"' : ""} marker-end="url(#ah-${color})"/>`);
+  const curve = (a, b, color, dashed) => { const my = (a.b + b.t) / 2; arrow(`M${a.x} ${a.b + 1} C ${a.x} ${my}, ${b.x} ${my}, ${b.x} ${b.t - 3}`, color, dashed); };
+  let ends = [], mainEnd = null;
+  for (const seg of bd.querySelectorAll("[data-seg]")) {
+    if (seg.classList.contains("bd-line")) {
+      const bx = [...seg.querySelectorAll(".bx")].map(R); if (!bx.length) continue;
+      for (const e of ends) curve(e.box, bx[0], e.color, e.dashed);
+      for (let i = 1; i < bx.length; i++) arrow(`M${bx[i].x} ${bx[i - 1].b + 1} L${bx[i].x} ${bx[i].t - 3}`, "good");
+      ends = [{ box: bx[bx.length - 1], color: "good" }]; mainEnd = ends[0];
+    } else if (seg.classList.contains("bd-split")) {
+      const from = ends.length ? ends : []; const next = [];
+      for (const ln of seg.querySelectorAll(".bd-lane")) {
+        const color = ln.dataset.color, dashed = ln.classList.contains("alt"), h = R(ln.querySelector(".bd-h")), bx = [...ln.querySelectorAll(".bx")].map(R);
+        for (const e of from) curve(e.box, h, color, dashed);
+        let prev = h;
+        for (const b of bx) { arrow(`M${b.x} ${prev.b + 1} L${b.x} ${b.t - 3}`, color, dashed); prev = b; }
+        if (!ln.classList.contains("ends") && bx.length) next.push({ box: bx[bx.length - 1], color, dashed });
+      }
+      ends = next; mainEnd = next[0] || mainEnd;
+    } else if (seg.classList.contains("bd-side")) {
+      const ln = seg.querySelector(".bd-lane"), color = ln.dataset.color, h = R(ln.querySelector(".bd-h")), bx = [...ln.querySelectorAll(".bx")].map(R);
+      if (!ends.length) continue;
+      // Every open path meets at one point on the left, the detour leaves it to the right, and the main path carries on down from it.
+      const st = R(seg), p = { x: box.width * 0.24, y: st.t - 4 };
+      for (const e of ends) { const my = (e.box.b + p.y) / 2; paths.push(`<path d="M${e.box.x} ${e.box.b + 1} C ${e.box.x} ${my}, ${p.x} ${my}, ${p.x} ${p.y}" stroke="var(--${e.color})" stroke-width="2.5" fill="none" ${e.dashed ? 'stroke-dasharray="5 5"' : ""}/>`); }
+      paths.push(`<circle cx="${p.x}" cy="${p.y}" r="4" fill="var(--good)"/>`);
+      arrow(`M${p.x + 4} ${p.y} C ${h.x} ${p.y}, ${h.x} ${p.y}, ${h.x} ${h.t - 3}`, color, true);
+      let prev = h; for (const b of bx) { arrow(`M${b.x} ${prev.b + 1} L${b.x} ${b.t - 3}`, color, true); prev = b; }
+      // Carry the main path straight down past the detour, so the next arrows don't cut through it.
+      const low = st.b + 2;
+      paths.push(`<path d="M${p.x} ${p.y} L${p.x} ${low}" stroke="var(--good)" stroke-width="2.5" fill="none"/>`);
+      ends = [{ box: { x: p.x, b: low - 1, t: low, l: p.x, r: p.x }, color: "good" }];
+    }
+  }
+  const markers = LANE_COLORS.map(c => `<marker id="ah-${c}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--${c})"/></marker>`).join("");
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("class", "bd-svg"); svg.setAttribute("width", box.width); svg.setAttribute("height", bd.scrollHeight);
+  svg.innerHTML = `<defs>${markers}</defs>${paths.join("")}`;
+  bd.prepend(svg);
+  // Glow on the first unwatched entry along the main path, once you've started.
+  const T = TR(); if (!T || !T.entry) return;
+  const boxes = [...bd.querySelectorAll(".bd-line .bx, .bd-split .bd-lane:not(.alt) .bx")];
+  if (boxes.some(b => b.classList.contains("done"))) { const nx = boxes.find(b => !b.classList.contains("done") && b.dataset.nid && cur.g.nodes[b.dataset.nid] && cur.g.nodes[b.dataset.nid].status !== "NOT_YET_RELEASED"); if (nx) nx.classList.add("next"); }
+}
+addEventListener("resize", () => { if (viewMode === "map") drawBranches(); });
+// Suggest a fix: opens a new GitHub issue on the site's repo with the franchise filled in.
+function fixLink(name, seed) {
+  const title = `Watch order fix: ${name}`;
+  const body = `Franchise: ${name}\nPage: https://eonicmystic.github.io/anime-watch-order/#${seed}\n\nWhich entry is wrong?\n\nWhat should it say (and a source, if you have one)?\n`;
+  return `https://github.com/EonicMystic/anime-watch-order/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+}
+
 function renderFranchise() {
+  renderFranchiseInner();
+  if (viewMode === "map") requestAnimationFrame(drawBranches);
+}
+function renderFranchiseInner() {
   const { g, root, fr } = cur, all = Object.values(g.nodes);
   const release = all.slice().sort((a, b) => startKey(a) - startKey(b) || (b.tag === "Essential") - (a.tag === "Essential"));
   const hasStory = fr && fr.F.story;
@@ -392,10 +598,14 @@ function renderFranchise() {
       ${fr && fr.F.blurb ? `<p class="blurb">${esc(fr.F.blurb)}</p>` : ""}
       <div class="facts"><span><b>${count("Essential")}</b> essential</span><span><b>${count("Optional")}</b> optional</span><span><b>${count("Skippable")}</b> skippable</span>${count("Alternate") ? `<span><b>${count("Alternate")}</b> alternate</span>` : ""}<span>Essential: <b>${fmtH(essMin)}</b>${essNoFill < essMin - 30 ? ` (<b>${fmtH(essNoFill)}</b> skipping filler)` : ""}</span><span>Everything: <b>${fmtH(allMin)}</b></span></div>
       ${T && T.entry && ess.length ? `<div><div class="facts" style="margin-bottom:5px"><span>You've finished <b>${essDone} of ${ess.length}</b> essential entries</span></div><div class="bar"><i style="width:${(essDone / ess.length * 100).toFixed(1)}%"></i></div></div>` : ""}
+      ${T && T.entry ? planLine(cur.shown) : ""}
       ${toAdd.length ? `<div><button class="btn primary" id="addall">+ Add ${toAdd.length} essential ${toAdd.length === 1 ? "entry" : "entries"} to your Watchlist</button></div>` : ""}
       ${g.truncated ? `<p class="blurb err">This franchise is huge, so only the ${MAX_NODES} entries closest to the show you picked are listed.</p>` : ""}
+      <div class="fixrow"><a href="${esc(fixLink(fr ? fr.F.name : root.title, g.seed))}" target="_blank" rel="noopener">Something wrong? Suggest a fix</a></div>
     </div>
+    ${comingNext(all)}
     <div class="controls">
+      <span class="seg" role="group" aria-label="View"><button data-view="list" aria-pressed="${viewMode === "list"}">List</button><button data-view="map" aria-pressed="${viewMode === "map"}">Map</button></span>
       ${hasStory ? `<span class="seg" role="group" aria-label="Order"><button data-order="release" aria-pressed="${orderMode === "release"}">Release order</button><button data-order="story" aria-pressed="${orderMode === "story"}">Story order</button></span>` : ""}
       <span class="seg" role="group" aria-label="Show"><button data-show="essential" aria-pressed="${showMode === "essential"}">Essential</button><button data-show="main" aria-pressed="${showMode === "main"}">+ Optional</button><button data-show="all" aria-pressed="${showMode === "all"}">Everything</button></span>
       <label class="chk"><input type="checkbox" id="spoil" ${spoilerFree ? "checked" : ""}> Spoiler-free notes</label>
@@ -403,7 +613,8 @@ function renderFranchise() {
       <button class="btn sm" id="refresh" title="Check AniList again for new entries">Refresh</button>
     </div>
     <div class="legend"><span><span class="tag Essential">Essential</span> main story</span><span><span class="tag Optional">Optional</span> side stories, spin-offs</span><span><span class="tag Skippable">Skippable</span> recaps</span><span><span class="tag Alternate">Alternate</span> another version of the same story</span></div>
-    <div class="list">${rows || `<div class="msg">Nothing to show with this filter. Try Everything.</div>`}${extraRows ? `<div class="sep">Not part of the story order</div>${extraRows}` : ""}</div>`;
+    ${viewMode === "map" ? `<div class="panel">${mapView(all)}${fr && fr.F.map ? "" : `<p class="sm-note" style="margin:10px 0 0">This franchise runs in one line. Optional entries, recaps and other versions are in the List view.</p>`}</div>`
+      : `<div class="list">${rows || `<div class="msg">Nothing to show with this filter. Try Everything.</div>`}${extraRows ? `<div class="sep">Not part of the story order</div>${extraRows}` : ""}</div>`}`;
 }
 async function openShow(id) {
   $("results").innerHTML = ""; $("q").value = "";
@@ -427,6 +638,9 @@ async function openShow(id) {
 }
 $("out").addEventListener("click", async ev => {
   const o = ev.target.closest("[data-order]"); if (o) { orderMode = o.dataset.order; store.set("wo:order", orderMode); renderFranchise(); return; }
+  const vw = ev.target.closest("[data-view]"); if (vw) { viewMode = vw.dataset.view; store.set("wo:view", viewMode); renderFranchise(); return; }
+  const fo = ev.target.closest("[data-follow]");
+  if (fo && TR()) { const on = !fo.classList.contains("on"); TR().setFollowing(fo.dataset.follow, fo.dataset.sid, on); renderFranchise(); return; }
   const s = ev.target.closest("[data-show]"); if (s) { showMode = s.dataset.show; store.set("wo:show", showMode); renderFranchise(); return; }
   if (ev.target.closest("#share") && cur) { shareImage(ev.target.closest("#share")); return; }
   const rv = ev.target.closest("[data-reveal]"); if (rv) { revealed.add(rv.dataset.reveal); renderFranchise(); return; }
@@ -445,7 +659,7 @@ $("out").addEventListener("click", async ev => {
     for (let i = 0; i < list.length; i++) { aa.textContent = `Adding ${i + 1} of ${list.length}…`; await T.set(list[i].id, { status: "PLANNING" }, mediaOf(list[i])); await sleep(250); }
     renderFranchise(); return;
   }
-  if (ev.target.closest("#refresh") && cur) { try { localStorage.removeItem("wo2:graph:" + cur.g.seed); } catch (e) {} openShow(cur.g.seed); return; }
+  if (ev.target.closest("#refresh") && cur) { try { localStorage.removeItem("wo3:graph:" + cur.g.seed); } catch (e) {} openShow(cur.g.seed); return; }
   const a = ev.target.closest("[data-add]");
   if (a && cur && TR()) {
     const n = cur.g.nodes[a.dataset.add]; if (!n) return;
@@ -461,6 +675,7 @@ $("out").addEventListener("click", async ev => {
 });
 
 $("out").addEventListener("change", async ev => {
+  if (ev.target.id === "pace") { setTrPref("pace", Number(ev.target.value)); renderFranchise(); return; }
   if (ev.target.id === "spoil") { spoilerFree = ev.target.checked; store.set("wo:spoilerfree", spoilerFree); revealed.clear(); renderFranchise(); return; }
   const sc = ev.target.closest("[data-score]");
   if (sc && TR()) { await TR().set(Number(sc.dataset.score), { score: Number(sc.value) }); }
@@ -587,6 +802,7 @@ function trackerReady() {
   if (T.loadMalScores) T.loadMalScores();
   if (T.loadDubs) T.loadDubs();
   if (T.loadFillerFile) T.loadFillerFile();
+  if (T.loadSeasons) T.loadSeasons().then(d => { SEASONS = d; if (cur) renderFranchise(); }).catch(() => {});
   if (T.onChange) T.onChange(() => { if (cur) renderFranchise(); else if (!location.hash.slice(1)) renderHome(); });
   if (cur) renderFranchise(); else if (!location.hash.slice(1)) renderHome();
 }
