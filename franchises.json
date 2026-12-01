@@ -93,7 +93,7 @@
      "kuinaki sentaku"
     ],
     "tag": "Optional",
-    "note": "Levi's backstory. Best after Season 2, when it won't spoil anything."
+    "note": "Levi's backstory. Watch after Season 1."
    }
   ]
  },
@@ -258,26 +258,28 @@
      "second season"
     ],
     "tag": "Essential",
-    "note": "Contains Nekomonogatari White, Kabukimonogatari, Otorimonogatari, Onimonogatari and Koimonogatari."
-   },
-   {
-    "eq": [
-     "tsukimonogatari"
-    ],
-    "tag": "Essential"
+    "note": "Contains Nekomonogatari White, Kabukimonogatari, Otorimonogatari, Onimonogatari and Koimonogatari. In story order, Kabuki and Otori come before Neko White, and Owarimonogatari fits before Oni."
    },
    {
     "eq": [
      "owarimonogatari"
     ],
-    "tag": "Essential"
+    "tag": "Essential",
+    "note": "Its stories happen in the middle of Second Season, after Nekomonogatari White and before Onimonogatari. Most people watch it after Second Season."
+   },
+   {
+    "eq": [
+     "tsukimonogatari"
+    ],
+    "tag": "Essential",
+    "note": "Follows Koimonogatari, the last arc of Second Season."
    },
    {
     "eq": [
      "koyomimonogatari"
     ],
     "tag": "Essential",
-    "note": "Twelve short stories across the whole school year; most fit in earlier."
+    "note": "Twelve short stories spread across the whole school year. Watching them here, before the Owarimonogatari finale, is the usual compromise."
    },
    {
     "m": [
@@ -285,27 +287,30 @@
      "owarimonogatari 2nd season",
      "owarimonogatari second season"
     ],
-    "tag": "Essential"
+    "tag": "Essential",
+    "note": "The finale of Araragi's final year."
+   },
+   {
+    "m": [
+     "zoku owarimonogatari"
+    ],
+    "tag": "Essential",
+    "note": "Follows the Owarimonogatari finale."
    },
    {
     "eq": [
      "hanamonogatari"
     ],
     "tag": "Essential",
-    "note": "Set after Araragi graduates, so it goes after Owarimonogatari in the story."
-   },
-   {
-    "m": [
-     "zoku owarimonogatari"
-    ],
-    "tag": "Essential"
+    "note": "Set in April after Araragi graduates, so it's last in story order, after Zoku Owarimonogatari."
    },
    {
     "m": [
      "off monster",
      "off and monster"
     ],
-    "tag": "Essential"
+    "tag": "Essential",
+    "note": "Adapts the later novels, set after Hanamonogatari."
    }
   ]
  },
@@ -418,7 +423,7 @@
   "slug": "naruto",
   "name": "Naruto",
   "search": "Naruto",
-  "blurb": "Naruto, then Shippuden, then Boruto. The Last movie fits just before Shippuden's final episode.",
+  "blurb": "Naruto, then Shippuden, then Boruto. The Last movie fits near the end of Shippuden.",
   "story": false,
   "items": [
    {
@@ -429,7 +434,7 @@
      "MOVIE"
     ],
     "tag": "Essential",
-    "note": "Watch before Shippuden's last episode (500), which shows the wedding after it."
+    "note": "Set after Shippuden episode 493. Episode 500 shows the wedding that follows it, so watch it before episode 500 or right after the series."
    },
    {
     "m": [
@@ -439,7 +444,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Its story is retold in Boruto's episodes 53–66."
+    "note": "Its story is retold in Boruto's Chunin Exams arc (around episodes 53–66)."
    }
   ]
  },
@@ -1103,7 +1108,7 @@
      "memory snow"
     ],
     "tag": "Optional",
-    "note": "Light side story set during Season 1. Watch after Season 1."
+    "note": "Light side story set between episodes 11 and 12 of Season 1. Watch it there or after Season 1."
    },
    {
     "m": [
@@ -1111,14 +1116,14 @@
      "hyouketsu no kizuna"
     ],
     "tag": "Optional",
-    "note": "Prequel about Emilia and Puck. Best after Season 1, before Season 2."
+    "note": "Prequel about Emilia and Puck, set before Season 1. Best watched after Season 1, before Season 2."
    },
    {
     "m": [
      "director s cut"
     ],
     "tag": "Alternate",
-    "note": "Season 1 re-edited into hour-long episodes. Watch this or the original."
+    "note": "Season 1 re-edited into 13 longer episodes with extra scenes. Watch this or the original."
    }
   ]
  },
@@ -1200,7 +1205,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Set between Seasons 2 and 3."
+    "note": "Set between the Final Exams and the Forest Training Camp, so between Seasons 2 and 3."
    },
    {
     "m": [
@@ -1210,7 +1215,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Watch after Season 4."
+    "note": "Set after Season 5's events, though it came out during Season 4. Best after Season 5."
    },
    {
     "m": [
@@ -1220,7 +1225,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Watch after Season 5."
+    "note": "Set during Season 5, after the Endeavor Agency arc. Watch after Season 5."
    },
    {
     "m": [
@@ -1230,7 +1235,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Watch after Season 6."
+    "note": "Set early in Season 7. Watch after Season 6 or a few episodes into Season 7."
    },
    {
     "m": [
@@ -1315,7 +1320,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Built around Shanks. Best after the Wano arc."
+    "note": "Built around Shanks. Guides place it around episode 1030, during the Wano arc."
    }
   ]
  },
@@ -1544,7 +1549,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Original story. Watch after Season 2."
+    "note": "Original story set after Season 2. Watch after it."
    },
    {
     "m": [
@@ -1552,7 +1557,7 @@
      "tensura nikki"
     ],
     "tag": "Optional",
-    "note": "Slice-of-life spin-off. Best after Season 2."
+    "note": "Slice-of-life spin-off. Best after Season 2 Part 1."
    },
    {
     "m": [
@@ -1978,7 +1983,7 @@
      "OVA"
     ],
     "tag": "Essential",
-    "note": "Kenshin's past. Best after the 1996 series' Kyoto arc."
+    "note": "Kenshin's past, set before the series. Many fans watch it after the Kyoto arc to avoid spoilers."
    },
    {
     "m": [
@@ -2000,7 +2005,7 @@
      "OVA"
     ],
     "tag": "Optional",
-    "note": "Epilogue OVA set after the manga's story."
+    "note": "Set after the series, later in Kenshin's life."
    }
   ]
  },
@@ -2183,7 +2188,7 @@
      "TV"
     ],
     "tag": "Optional",
-    "note": "Spin-off about Accelerator, set after Index III."
+    "note": "Spin-off set between Index's first and second seasons in the story, though it came out after Index III."
    },
    {
     "m": [
@@ -2193,7 +2198,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Side story. Best after Index II."
+    "note": "Largely standalone. Released after Railgun S; set after Railgun T in the story."
    }
   ]
  },
@@ -2364,7 +2369,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Original story. Watch after the first TV series (episode 170)."
+    "note": "Original story set after the first TV series (episode 170)."
    }
   ]
  },
@@ -2964,7 +2969,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Original story. Watch after Season 1."
+    "note": "Original story. Watch after Season 2."
    }
   ]
  },
@@ -2981,14 +2986,14 @@
      "eris goblin slayer"
     ],
     "tag": "Optional",
-    "note": "Side story. Watch after Season 1 Part 2."
+    "note": "Side story following Eris during Season 1's final arc. Watch after Season 1."
    },
    {
     "m": [
      "guardian fitz"
     ],
     "tag": "Optional",
-    "note": "Prologue to Season 2. Watch before it."
+    "note": "Episode 0 of Season 2. Watch before it."
    }
   ]
  },
@@ -3046,7 +3051,7 @@
      "MOVIE"
     ],
     "tag": "Optional",
-    "note": "Watch after Season 6."
+    "note": "Came out after Season 6. Watch after it."
    }
   ]
  },
