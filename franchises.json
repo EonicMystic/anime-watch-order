@@ -1,114 +1,3185 @@
 [
-  {
-    "slug": "demon-slayer", "name": "Demon Slayer", "search": "Kimetsu no Yaiba",
-    "blurb": "Release order is the story order. The one choice is the Mugen Train movie or its TV version.",
-    "story": false,
-    "items": [
-      { "m": ["mugen train", "mugen ressha"], "f": ["MOVIE"], "tag": "Essential", "note": "Pick this or the Mugen Train Arc TV version. Same story; the movie is the original release." },
-      { "m": ["mugen train", "mugen ressha"], "f": ["TV"], "tag": "Alternate", "note": "TV version of the Mugen Train movie, with one extra opening episode about Rengoku. Watch this or the movie, not both." }
+ {
+  "slug": "demon-slayer",
+  "name": "Demon Slayer",
+  "search": "Kimetsu no Yaiba",
+  "blurb": "Release order is the story order. The one choice is the Mugen Train movie or its TV version.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "mugen train",
+     "mugen ressha"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Pick this or the Mugen Train Arc TV version. Same story; the movie is the original release."
+   },
+   {
+    "m": [
+     "mugen train",
+     "mugen ressha"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "TV version of the Mugen Train movie, with one extra opening episode about Rengoku. Watch this or the movie, not both."
+   }
+  ]
+ },
+ {
+  "slug": "jujutsu-kaisen",
+  "name": "Jujutsu Kaisen",
+  "search": "Jujutsu Kaisen",
+  "blurb": "Jujutsu Kaisen 0 is a prequel movie. Watch it in release order the first time, after Season 1.",
+  "story": true,
+  "items": [
+   {
+    "m": [
+     "jujutsu kaisen 0"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Prequel set a year before Season 1. Release order (after Season 1) is the usual recommendation for a first watch."
+   },
+   {
+    "eq": [
+     "jujutsu kaisen"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "jujutsu kaisen season 2",
+     "jujutsu kaisen 2nd season"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "culling game",
+     "shimetsu kaiyuu",
+     "jujutsu kaisen season 3",
+     "jujutsu kaisen 3rd season"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   }
+  ]
+ },
+ {
+  "slug": "attack-on-titan",
+  "name": "Attack on Titan",
+  "search": "Shingeki no Kyojin",
+  "blurb": "Release order is the story order. The compilation movies only retell the TV series.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "no regrets",
+     "kuinaki sentaku"
+    ],
+    "tag": "Optional",
+    "note": "Levi's backstory. Best after Season 2, when it won't spoil anything."
+   }
+  ]
+ },
+ {
+  "slug": "fate",
+  "name": "Fate",
+  "search": "Fate/Zero",
+  "blurb": "Story order starts with the prequel Fate/Zero. Unlimited Blade Works and Heaven's Feel are two different routes through the same war, so watch both.",
+  "story": true,
+  "items": [
+   {
+    "eq": [
+     "fate zero"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Prequel about the Fourth Holy Grail War, ten years before stay night. Some fans watch it after Unlimited Blade Works instead, because it reveals a few twists."
+   },
+   {
+    "m": [
+     "fate zero 2nd season",
+     "fate zero season 2"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "fate stay night unlimited blade works"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "The 2014 TV series. Rin's route."
+   },
+   {
+    "m": [
+     "unlimited blade works 2nd season",
+     "unlimited blade works season 2"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "presage flower"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Heaven's Feel, Sakura's route: the same war going differently."
+   },
+   {
+    "m": [
+     "lost butterfly"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "spring song"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "fate stay night"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2006 adaptation of Saber's route. Optional; older and looser than the newer adaptations."
+   },
+   {
+    "m": [
+     "unlimited blade works"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "2010 movie that squeezes Rin's route into one film. Skip it if you watch the 2014 series."
+   }
+  ]
+ },
+ {
+  "slug": "monogatari",
+  "name": "Monogatari",
+  "search": "Bakemonogatari",
+  "blurb": "Watch in release order first, starting with Bakemonogatari. The story order below is the commonly recommended in-story timeline for a rewatch.",
+  "story": true,
+  "items": [
+   {
+    "m": [
+     "kizumonogatari i",
+     "tekketsu"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Earliest in the story: the spring break before Bakemonogatari."
+   },
+   {
+    "m": [
+     "kizumonogatari ii",
+     "nekketsu"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "kizumonogatari iii",
+     "reiketsu"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "nekomonogatari kuro",
+     "nekomonogatari black"
+    ],
+    "tag": "Essential",
+    "note": "Golden Week, between Kizumonogatari and Bakemonogatari."
+   },
+   {
+    "eq": [
+     "bakemonogatari"
+    ],
+    "tag": "Essential",
+    "note": "Where release order starts."
+   },
+   {
+    "eq": [
+     "nisemonogatari"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "second season"
+    ],
+    "tag": "Essential",
+    "note": "Contains Nekomonogatari White, Kabukimonogatari, Otorimonogatari, Onimonogatari and Koimonogatari."
+   },
+   {
+    "eq": [
+     "tsukimonogatari"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "owarimonogatari"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "koyomimonogatari"
+    ],
+    "tag": "Essential",
+    "note": "Twelve short stories across the whole school year; most fit in earlier."
+   },
+   {
+    "m": [
+     "owarimonogatari ge",
+     "owarimonogatari 2nd season",
+     "owarimonogatari second season"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "hanamonogatari"
+    ],
+    "tag": "Essential",
+    "note": "Set after Araragi graduates, so it goes after Owarimonogatari in the story."
+   },
+   {
+    "m": [
+     "zoku owarimonogatari"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "off monster",
+     "off and monster"
+    ],
+    "tag": "Essential"
+   }
+  ]
+ },
+ {
+  "slug": "dragon-ball",
+  "name": "Dragon Ball",
+  "search": "Dragon Ball",
+  "blurb": "Dragon Ball, then Z, then Super. Kai is a shorter recut of Z, and GT is an alternate ending that Super replaced.",
+  "story": true,
+  "items": [
+   {
+    "eq": [
+     "dragon ball"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "dragon ball z"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Or watch Dragon Ball Z Kai instead."
+   },
+   {
+    "m": [
+     "dragon ball z kai",
+     "dragon ball kai"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "Recut of Z with most filler removed and a new dub. Watch this or Z, not both."
+   },
+   {
+    "m": [
+     "daima"
+    ],
+    "tag": "Essential",
+    "note": "Set shortly after Z's Majin Buu saga."
+   },
+   {
+    "m": [
+     "battle of gods"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Dragon Ball Super's first arc retells this movie. Watch one or the other."
+   },
+   {
+    "m": [
+     "resurrection f",
+     "fukkatsu no f"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Dragon Ball Super's second arc retells this movie. Watch one or the other."
+   },
+   {
+    "eq": [
+     "dragon ball super"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "super broly"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Follows Dragon Ball Super."
+   },
+   {
+    "m": [
+     "super hero"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "dragon ball gt"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "Takes place after Z, but Dragon Ball Super replaced it in the story. Optional."
+   }
+  ]
+ },
+ {
+  "slug": "naruto",
+  "name": "Naruto",
+  "search": "Naruto",
+  "blurb": "Naruto, then Shippuden, then Boruto. The Last movie fits just before Shippuden's final episode.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "the last naruto the movie"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Watch before Shippuden's last episode (500), which shows the wedding after it."
+   },
+   {
+    "m": [
+     "boruto naruto the movie"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Its story is retold in Boruto's episodes 53–66."
+   }
+  ]
+ },
+ {
+  "slug": "steins-gate",
+  "name": "Steins;Gate",
+  "search": "Steins;Gate",
+  "blurb": "Steins;Gate 0 branches off near the end of the first series, so the story order splits the first series in two.",
+  "story": true,
+  "items": [
+   {
+    "eq": [
+     "steins gate"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "sn": "Episodes 1–22 first."
+   },
+   {
+    "m": [
+     "missing link",
+     "divide by zero",
+     "kyoukaimenjou"
+    ],
+    "tag": "Essential",
+    "note": "Episode 23β: the alternate episode 23 that leads into Steins;Gate 0."
+   },
+   {
+    "eq": [
+     "steins gate 0"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "steins gate"
+    ],
+    "f": [
+     "TV"
+    ],
+    "again": true,
+    "tag": "Essential",
+    "note": "Back to episodes 23–24 for the true ending."
+   },
+   {
+    "m": [
+     "load region",
+     "fuka ryouiki"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Set after the true ending."
+   }
+  ]
+ },
+ {
+  "slug": "code-geass",
+  "name": "Code Geass",
+  "search": "Code Geass",
+  "blurb": "R1, then R2. The 2019 movie Lelouch of the Re;surrection follows the recap movie trilogy, which changes one key event.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "resurrection",
+     "fukkatsu no lelouch"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues from the recap movie trilogy, not the TV ending. Watch at least the third recap movie first, or read what it changes."
+   },
+   {
+    "m": [
+     "kodou",
+     "awakening",
+     "handou",
+     "transgression",
+     "oudou",
+     "glorification"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Recap movie trilogy. Mostly retells R1 and R2, but sets up Lelouch of the Re;surrection."
+   }
+  ]
+ },
+ {
+  "slug": "gundam-uc",
+  "name": "Gundam (Universal Century)",
+  "aka": "Mobile Suit Gundam UC",
+  "search": "Mobile Suit Gundam",
+  "blurb": "The original Gundam timeline. Story order follows the in-universe years; the other Gundam series (Wing, SEED, 00, Iron-Blooded Orphans, The Witch from Mercury) are separate universes you can start fresh.",
+  "story": true,
+  "items": [
+   {
+    "m": [
+     "gundam the origin"
+    ],
+    "tag": "Optional",
+    "note": "Prequel (U.C. 0068–0079) about Char and Sayla's childhood. Made in 2015; best after the original series even though it comes first in the story."
+   },
+   {
+    "eq": [
+     "mobile suit gundam",
+     "kidou senshi gundam"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0079: the One Year War. The 1981–82 movie trilogy retells it if you'd rather watch that."
+   },
+   {
+    "m": [
+     "08th ms team"
+    ],
+    "tag": "Optional",
+    "note": "U.C. 0079: a side story on Earth during the One Year War."
+   },
+   {
+    "m": [
+     "war in the pocket"
+    ],
+    "tag": "Optional",
+    "note": "U.C. 0079–0080: a side story near the end of the One Year War."
+   },
+   {
+    "m": [
+     "stardust memory"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0083: sets up the Titans in Zeta Gundam."
+   },
+   {
+    "eq": [
+     "mobile suit zeta gundam",
+     "kidou senshi z gundam"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0087."
+   },
+   {
+    "eq": [
+     "mobile suit gundam zz",
+     "kidou senshi gundam zz"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0088."
+   },
+   {
+    "m": [
+     "char s counterattack",
+     "gyakushuu no char"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0093: the end of the Amuro and Char story."
+   },
+   {
+    "m": [
+     "gundam unicorn"
+    ],
+    "f": [
+     "OVA"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0096. The OVA is the original; Gundam Unicorn RE:0096 is a TV recut of it."
+   },
+   {
+    "m": [
+     "gundam unicorn re 0096"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "TV recut of the Gundam Unicorn OVA. Watch one or the other."
+   },
+   {
+    "eq": [
+     "mobile suit gundam narrative",
+     "mobile suit gundam nt",
+     "kidou senshi gundam nt"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0097: follows Gundam Unicorn."
+   },
+   {
+    "m": [
+     "hathaway"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0105."
+   },
+   {
+    "m": [
+     "gundam f91"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0123."
+   },
+   {
+    "m": [
+     "victory gundam"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "U.C. 0153."
+   }
+  ]
+ },
+ {
+  "slug": "gundam-seed",
+  "name": "Gundam SEED",
+  "search": "Mobile Suit Gundam SEED",
+  "blurb": "SEED, then SEED Destiny, then the 2024 movie SEED Freedom. The HD remasters are alternate versions.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "mobile suit gundam seed",
+     "kidou senshi gundam seed"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "mobile suit gundam seed destiny",
+     "kidou senshi gundam seed destiny"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "seed freedom"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues after SEED Destiny."
+   },
+   {
+    "m": [
+     "hd remaster"
+    ],
+    "tag": "Alternate",
+    "note": "Remastered version of the series. Watch this or the original."
+   }
+  ]
+ },
+ {
+  "slug": "gundam-00",
+  "name": "Gundam 00",
+  "search": "Mobile Suit Gundam 00",
+  "blurb": "Season 1, Season 2, then the movie A wakening of the Trailblazer.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "trailblazer"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues after Season 2."
+   }
+  ]
+ },
+ {
+  "slug": "evangelion",
+  "name": "Evangelion",
+  "aka": "Neon Genesis Evangelion Rebuild",
+  "search": "Neon Genesis Evangelion",
+  "blurb": "The TV series, then The End of Evangelion. The four Rebuild movies are a separate retelling with a different ending; watch them after.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "neon genesis evangelion",
+     "shin seiki evangelion"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "end of evangelion"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Alternate take on the last two episodes. Watch right after the TV series."
+   },
+   {
+    "m": [
+     "death rebirth",
+     "death and rebirth",
+     "death true"
+    ],
+    "tag": "Skippable",
+    "note": "Mostly a recap of the TV series."
+   },
+   {
+    "m": [
+     "you are not alone"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Rebuild 1/4: a retelling that drifts further from the TV series with each film."
+   },
+   {
+    "m": [
+     "you can not advance"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Rebuild 2/4."
+   },
+   {
+    "m": [
+     "you can not redo"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Rebuild 3/4."
+   },
+   {
+    "m": [
+     "thrice upon a time"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Rebuild 4/4: the final ending."
+   }
+  ]
+ },
+ {
+  "slug": "haruhi",
+  "name": "Haruhi Suzumiya",
+  "search": "Suzumiya Haruhi no Yuuutsu",
+  "blurb": "Watch the 2009 version, which has every episode in story order, then the movie The Disappearance of Haruhi Suzumiya.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "haruhi suzumiya 2009",
+     "haruhi no yuuutsu 2009"
+    ],
+    "tag": "Essential",
+    "note": "All the 2006 episodes plus 14 new ones, in story order. Start here."
+   },
+   {
+    "eq": [
+     "the melancholy of haruhi suzumiya",
+     "suzumiya haruhi no yuuutsu"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "The 2006 broadcast, shown in a shuffled order. The 2009 version includes all of it."
+   },
+   {
+    "m": [
+     "disappearance of haruhi suzumiya",
+     "suzumiya haruhi no shoushitsu"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Follows the 2009 series."
+   },
+   {
+    "m": [
+     "haruhi chan"
+    ],
+    "tag": "Optional",
+    "note": "Comedy spin-off shorts."
+   }
+  ]
+ },
+ {
+  "slug": "fullmetal-alchemist",
+  "name": "Fullmetal Alchemist",
+  "search": "Fullmetal Alchemist: Brotherhood",
+  "blurb": "Brotherhood is the full adaptation of the manga, so start there. The 2003 series is a different story that leaves the manga halfway through.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "fullmetal alchemist brotherhood"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Full adaptation of the manga. Start here."
+   },
+   {
+    "eq": [
+     "fullmetal alchemist",
+     "hagane no renkinjutsushi"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2003 series: follows the manga at first, then tells its own story. Separate from Brotherhood."
+   },
+   {
+    "m": [
+     "conqueror of shamballa"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Ending to the 2003 series, not Brotherhood."
+   },
+   {
+    "m": [
+     "sacred star of milos"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Side story set during Brotherhood."
+   }
+  ]
+ },
+ {
+  "slug": "ghost-in-the-shell",
+  "name": "Ghost in the Shell",
+  "search": "Ghost in the Shell",
+  "blurb": "Several separate versions: the 1995 films, the Stand Alone Complex TV series, the Arise reboot and SAC_2045. Each can be watched on its own.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "ghost in the shell",
+     "koukaku kidoutai"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "The 1995 film. Followed by Innocence."
+   },
+   {
+    "m": [
+     "innocence"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Sequel to the 1995 film."
+   },
+   {
+    "m": [
+     "stand alone complex"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Its own continuity, separate from the films. 2nd GIG and Solid State Society follow it."
+   },
+   {
+    "m": [
+     "2nd gig"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "solid state society"
+    ],
+    "tag": "Essential",
+    "note": "Follows Stand Alone Complex 2nd GIG."
+   },
+   {
+    "m": [
+     "sac 2045"
+    ],
+    "tag": "Essential",
+    "note": "Continues the Stand Alone Complex continuity."
+   },
+   {
+    "m": [
+     "arise"
+    ],
+    "tag": "Alternate",
+    "note": "A separate reboot with a younger Major. Followed by The New Movie."
+   },
+   {
+    "m": [
+     "the new movie"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Concludes the Arise reboot."
+   }
+  ]
+ },
+ {
+  "slug": "gintama",
+  "name": "Gintama",
+  "search": "Gintama",
+  "blurb": "Release order is the story order. The 2010 movie retells a TV arc, and Gintama: The Final is the ending.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "shinyaku benizakura",
+     "benizakura hen"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Skippable",
+    "note": "Retells the TV series' Benizakura arc."
+   },
+   {
+    "m": [
+     "be forever yorozuya",
+     "eien no yorozuya"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story. Best after Gintama' Enchousen."
+   },
+   {
+    "m": [
+     "gintama the final"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "The ending. Watch after the Silver Soul arc (Gintama.: Shirogane no Tamashii-hen)."
+   }
+  ]
+ },
+ {
+  "slug": "sword-art-online",
+  "name": "Sword Art Online",
+  "search": "Sword Art Online",
+  "blurb": "Seasons in release order, with the Ordinal Scale movie between Season 2 and Alicization. Progressive retells the start from Asuna's side.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "ordinal scale"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Watch after Sword Art Online II, before Alicization."
+   },
+   {
+    "m": [
+     "aria of a starless night",
+     "hoshi naki yoru no aria"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Progressive: retells the first floors from Asuna's side. Best after Season 1."
+   },
+   {
+    "m": [
+     "scherzo of deep night",
+     "kuraki yuuyami no scherzo"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Progressive, part 2."
+   },
+   {
+    "m": [
+     "gun gale online"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Spin-off with a different lead, set in GGO."
+   }
+  ]
+ },
+ {
+  "slug": "re-zero",
+  "name": "Re:Zero",
+  "aka": "Re:Zero kara Hajimeru Isekai Seikatsu",
+  "search": "Re:Zero kara Hajimeru Isekai Seikatsu",
+  "blurb": "Seasons in order, with the Memory Snow OVA after Season 1 and The Frozen Bond OVA before Season 2.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "memory snow"
+    ],
+    "tag": "Optional",
+    "note": "Light side story set during Season 1. Watch after Season 1."
+   },
+   {
+    "m": [
+     "frozen bond",
+     "hyouketsu no kizuna"
+    ],
+    "tag": "Optional",
+    "note": "Prequel about Emilia and Puck. Best after Season 1, before Season 2."
+   },
+   {
+    "m": [
+     "director s cut"
+    ],
+    "tag": "Alternate",
+    "note": "Season 1 re-edited into hour-long episodes. Watch this or the original."
+   }
+  ]
+ },
+ {
+  "slug": "lupin",
+  "name": "Lupin III",
+  "search": "Lupin III",
+  "blurb": "Mostly standalone adventures, so start anywhere. Part 1 (1971) and Part 2 are the classics; The Castle of Cagliostro is the famous movie.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "castle of cagliostro",
+     "cagliostro no shiro"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Hayao Miyazaki's first film. Works on its own."
+   },
+   {
+    "m": [
+     "woman called fujiko mine",
+     "mine fujiko to iu onna"
+    ],
+    "tag": "Optional",
+    "note": "Darker prequel-style take on the gang. Works on its own."
+   }
+  ]
+ },
+ {
+  "slug": "haikyu",
+  "name": "Haikyu!!",
+  "search": "Haikyuu!!",
+  "blurb": "Seasons 1–4, then the movie The Dumpster Battle. The four compilation movies only retell the TV series.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "dumpster battle",
+     "gomisuteba no kessen"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues right after Season 4."
+   },
+   {
+    "m": [
+     "owari to hajimari",
+     "shousha to haisha",
+     "sainou to sense",
+     "concept no tatakai"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Skippable",
+    "note": "Compilation movie retelling the TV series."
+   }
+  ]
+ },
+ {
+  "slug": "my-hero-academia",
+  "name": "My Hero Academia",
+  "aka": "Boku no Hero Academia",
+  "search": "Boku no Hero Academia",
+  "blurb": "Seasons in release order. The movies are optional side stories; each fits after the season it came out alongside.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "two heroes",
+     "futari no hero"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Set between Seasons 2 and 3."
+   },
+   {
+    "m": [
+     "heroes rising"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Watch after Season 4."
+   },
+   {
+    "m": [
+     "world heroes mission"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Watch after Season 5."
+   },
+   {
+    "m": [
+     "you re next"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Watch after Season 6."
+   },
+   {
+    "m": [
+     "vigilantes"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Spin-off set before the main series."
+   }
+  ]
+ },
+ {
+  "slug": "one-piece",
+  "name": "One Piece",
+  "search": "One Piece",
+  "blurb": "The TV series is the story. The movies are optional side stories, and the Episode of specials retell TV arcs.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "one piece"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "episode of"
+    ],
+    "tag": "Skippable",
+    "note": "Retells a TV arc in shortened form."
+   },
+   {
+    "m": [
+     "strong world"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story by Eiichiro Oda. Doesn't affect the TV series."
+   },
+   {
+    "m": [
+     "film z"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story set after the timeskip."
+   },
+   {
+    "m": [
+     "film gold"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story set after the timeskip."
+   },
+   {
+    "m": [
+     "stampede"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story set after the timeskip."
+   },
+   {
+    "m": [
+     "film red"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Built around Shanks. Best after the Wano arc."
+   }
+  ]
+ },
+ {
+  "slug": "bleach",
+  "name": "Bleach",
+  "search": "Bleach",
+  "blurb": "The 2004 series, then Thousand-Year Blood War, which picks up right where it left off. The movies are optional.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "bleach"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "thousand year blood war",
+     "sennen kessen hen"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Picks up straight after episode 366 of the original series."
+   },
+   {
+    "m": [
+     "memories of nobody",
+     "diamonddust rebellion",
+     "fade to black",
+     "hell verse",
+     "jigoku hen"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story outside the series."
+   }
+  ]
+ },
+ {
+  "slug": "hunter-x-hunter",
+  "name": "Hunter x Hunter",
+  "search": "Hunter x Hunter (2011)",
+  "blurb": "Watch the 2011 series. The 1999 series is an older adaptation of the early arcs.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "hunter x hunter 2011",
+     "hunter hunter 2011"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Full adaptation through the Election arc. Start here."
+   },
+   {
+    "eq": [
+     "hunter x hunter",
+     "hunter hunter"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "1999 adaptation of the early arcs, continued in OVAs."
+   },
+   {
+    "m": [
+     "greed island"
+    ],
+    "f": [
+     "OVA"
+    ],
+    "tag": "Alternate",
+    "note": "Continues the 1999 series."
+   },
+   {
+    "m": [
+     "phantom rouge",
+     "hiiro no genei",
+     "last mission"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story outside the series."
+   }
+  ]
+ },
+ {
+  "slug": "jojo",
+  "name": "JoJo's Bizarre Adventure",
+  "search": "JoJo no Kimyou na Bouken",
+  "blurb": "Each part is a new generation. Watch them in order: Parts 1–2, Stardust Crusaders, Diamond is Unbreakable, Golden Wind, Stone Ocean.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "jojo s bizarre adventure",
+     "jojo no kimyou na bouken"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Parts 1 and 2: Phantom Blood and Battle Tendency.",
+    "m": [
+     "bizarre adventure 2012",
+     "kimyou na bouken 2012"
     ]
-  },
-  {
-    "slug": "jujutsu-kaisen", "name": "Jujutsu Kaisen", "search": "Jujutsu Kaisen",
-    "blurb": "Jujutsu Kaisen 0 is a prequel movie. Watch it in release order the first time, after Season 1.",
-    "story": true,
-    "items": [
-      { "m": ["jujutsu kaisen 0"], "f": ["MOVIE"], "tag": "Essential", "note": "Prequel set a year before Season 1. Release order (after Season 1) is the usual recommendation for a first watch." },
-      { "eq": ["jujutsu kaisen"], "f": ["TV"], "tag": "Essential" },
-      { "m": ["jujutsu kaisen season 2", "jujutsu kaisen 2nd season"], "f": ["TV"], "tag": "Essential" },
-      { "m": ["culling game", "shimetsu kaiyuu", "jujutsu kaisen season 3", "jujutsu kaisen 3rd season"], "f": ["TV"], "tag": "Essential" }
-    ]
-  },
-  {
-    "slug": "attack-on-titan", "name": "Attack on Titan", "search": "Shingeki no Kyojin",
-    "blurb": "Release order is the story order. The compilation movies only retell the TV series.",
-    "story": false,
-    "items": [
-      { "m": ["no regrets", "kuinaki sentaku"], "tag": "Optional", "note": "Levi's backstory. Best after Season 2, when it won't spoil anything." }
-    ]
-  },
-  {
-    "slug": "fate", "name": "Fate", "search": "Fate/Zero",
-    "blurb": "Story order starts with the prequel Fate/Zero. Unlimited Blade Works and Heaven's Feel are two different routes through the same war, so watch both.",
-    "story": true,
-    "items": [
-      { "eq": ["fate zero"], "f": ["TV"], "tag": "Essential", "note": "Prequel about the Fourth Holy Grail War, ten years before stay night. Some fans watch it after Unlimited Blade Works instead, because it reveals a few twists." },
-      { "m": ["fate zero 2nd season", "fate zero season 2"], "f": ["TV"], "tag": "Essential" },
-      { "eq": ["fate stay night unlimited blade works"], "f": ["TV"], "tag": "Essential", "note": "The 2014 TV series. Rin's route." },
-      { "m": ["unlimited blade works 2nd season", "unlimited blade works season 2"], "f": ["TV"], "tag": "Essential" },
-      { "m": ["presage flower"], "f": ["MOVIE"], "tag": "Essential", "note": "Heaven's Feel, Sakura's route: the same war going differently." },
-      { "m": ["lost butterfly"], "f": ["MOVIE"], "tag": "Essential" },
-      { "m": ["spring song"], "f": ["MOVIE"], "tag": "Essential" },
-      { "eq": ["fate stay night"], "f": ["TV"], "tag": "Alternate", "note": "2006 adaptation of Saber's route. Optional; older and looser than the newer adaptations." },
-      { "m": ["unlimited blade works"], "f": ["MOVIE"], "tag": "Alternate", "note": "2010 movie that squeezes Rin's route into one film. Skip it if you watch the 2014 series." }
-    ]
-  },
-  {
-    "slug": "monogatari", "name": "Monogatari", "search": "Bakemonogatari",
-    "blurb": "Watch in release order first, starting with Bakemonogatari. The story order below is the commonly recommended in-story timeline for a rewatch.",
-    "story": true,
-    "items": [
-      { "m": ["kizumonogatari i", "tekketsu"], "f": ["MOVIE"], "tag": "Essential", "note": "Earliest in the story: the spring break before Bakemonogatari." },
-      { "m": ["kizumonogatari ii", "nekketsu"], "f": ["MOVIE"], "tag": "Essential" },
-      { "m": ["kizumonogatari iii", "reiketsu"], "f": ["MOVIE"], "tag": "Essential" },
-      { "m": ["nekomonogatari kuro", "nekomonogatari black"], "tag": "Essential", "note": "Golden Week, between Kizumonogatari and Bakemonogatari." },
-      { "eq": ["bakemonogatari"], "tag": "Essential", "note": "Where release order starts." },
-      { "eq": ["nisemonogatari"], "tag": "Essential" },
-      { "m": ["second season"], "tag": "Essential", "note": "Contains Nekomonogatari White, Kabukimonogatari, Otorimonogatari, Onimonogatari and Koimonogatari." },
-      { "eq": ["tsukimonogatari"], "tag": "Essential" },
-      { "eq": ["owarimonogatari"], "tag": "Essential" },
-      { "eq": ["koyomimonogatari"], "tag": "Essential", "note": "Twelve short stories across the whole school year; most fit in earlier." },
-      { "m": ["owarimonogatari ge", "owarimonogatari 2nd season", "owarimonogatari second season"], "tag": "Essential" },
-      { "eq": ["hanamonogatari"], "tag": "Essential", "note": "Set after Araragi graduates, so it goes after Owarimonogatari in the story." },
-      { "m": ["zoku owarimonogatari"], "tag": "Essential" },
-      { "m": ["off monster", "off and monster"], "tag": "Essential" }
-    ]
-  },
-  {
-    "slug": "dragon-ball", "name": "Dragon Ball", "search": "Dragon Ball",
-    "blurb": "Dragon Ball, then Z, then Super. Kai is a shorter recut of Z, and GT is an alternate ending that Super replaced.",
-    "story": true,
-    "items": [
-      { "eq": ["dragon ball"], "f": ["TV"], "tag": "Essential" },
-      { "eq": ["dragon ball z"], "f": ["TV"], "tag": "Essential", "note": "Or watch Dragon Ball Z Kai instead." },
-      { "m": ["dragon ball z kai", "dragon ball kai"], "f": ["TV"], "tag": "Alternate", "note": "Recut of Z with most filler removed and a new dub. Watch this or Z, not both." },
-      { "m": ["daima"], "tag": "Essential", "note": "Set shortly after Z's Majin Buu saga." },
-      { "m": ["battle of gods"], "f": ["MOVIE"], "tag": "Alternate", "note": "Dragon Ball Super's first arc retells this movie. Watch one or the other." },
-      { "m": ["resurrection f", "fukkatsu no f"], "f": ["MOVIE"], "tag": "Alternate", "note": "Dragon Ball Super's second arc retells this movie. Watch one or the other." },
-      { "eq": ["dragon ball super"], "f": ["TV"], "tag": "Essential" },
-      { "m": ["super broly"], "f": ["MOVIE"], "tag": "Essential", "note": "Follows Dragon Ball Super." },
-      { "m": ["super hero"], "f": ["MOVIE"], "tag": "Essential" },
-      { "eq": ["dragon ball gt"], "f": ["TV"], "tag": "Alternate", "note": "Takes place after Z, but Dragon Ball Super replaced it in the story. Optional." }
-    ]
-  },
-  {
-    "slug": "naruto", "name": "Naruto", "search": "Naruto",
-    "blurb": "Naruto, then Shippuden, then Boruto. The Last movie fits just before Shippuden's final episode.",
-    "story": false,
-    "items": [
-      { "m": ["the last naruto the movie"], "f": ["MOVIE"], "tag": "Essential", "note": "Watch before Shippuden's last episode (500), which shows the wedding after it." },
-      { "m": ["boruto naruto the movie"], "f": ["MOVIE"], "tag": "Optional", "note": "Its story is retold in Boruto's episodes 53–66." }
-    ]
-  },
-  {
-    "slug": "steins-gate", "name": "Steins;Gate", "search": "Steins;Gate",
-    "blurb": "Steins;Gate 0 branches off near the end of the first series, so the story order splits the first series in two.",
-    "story": true,
-    "items": [
-      { "eq": ["steins gate"], "f": ["TV"], "tag": "Essential", "sn": "Episodes 1–22 first." },
-      { "m": ["missing link", "divide by zero", "kyoukaimenjou"], "tag": "Essential", "note": "Episode 23β: the alternate episode 23 that leads into Steins;Gate 0." },
-      { "eq": ["steins gate 0"], "f": ["TV"], "tag": "Essential" },
-      { "eq": ["steins gate"], "f": ["TV"], "again": true, "tag": "Essential", "note": "Back to episodes 23–24 for the true ending." },
-      { "m": ["load region", "fuka ryouiki"], "f": ["MOVIE"], "tag": "Essential", "note": "Set after the true ending." }
-    ]
-  },
-  {
-    "slug": "code-geass", "name": "Code Geass", "search": "Code Geass",
-    "blurb": "R1, then R2. The 2019 movie Lelouch of the Re;surrection follows the recap movie trilogy, which changes one key event.",
-    "story": false,
-    "items": [
-      { "m": ["resurrection", "fukkatsu no lelouch"], "f": ["MOVIE"], "tag": "Essential", "note": "Continues from the recap movie trilogy, not the TV ending. Watch at least the third recap movie first, or read what it changes." },
-      { "m": ["kodou", "awakening", "handou", "transgression", "oudou", "glorification"], "f": ["MOVIE"], "tag": "Optional", "note": "Recap movie trilogy. Mostly retells R1 and R2, but sets up Lelouch of the Re;surrection." }
-    ]
-  }
+   },
+   {
+    "m": [
+     "stardust crusaders"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Part 3, in two halves (the second is Battle in Egypt)."
+   },
+   {
+    "m": [
+     "diamond is unbreakable",
+     "diamond wa kudakenai"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Part 4."
+   },
+   {
+    "m": [
+     "golden wind",
+     "ougon no kaze"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Part 5."
+   },
+   {
+    "m": [
+     "stone ocean"
+    ],
+    "tag": "Essential",
+    "note": "Part 6."
+   },
+   {
+    "m": [
+     "steel ball run"
+    ],
+    "tag": "Essential",
+    "note": "Part 7, a fresh start in a new universe."
+   },
+   {
+    "m": [
+     "thus spoke kishibe rohan",
+     "kishibe rohan wa ugokanai"
+    ],
+    "tag": "Optional",
+    "note": "Spin-off shorts about Rohan. Best after Part 4."
+   }
+  ]
+ },
+ {
+  "slug": "overlord",
+  "name": "Overlord",
+  "search": "Overlord",
+  "blurb": "Seasons 1–4, then the movie The Sacred Kingdom. The two compilation movies retell Seasons 1 and 2.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "sacred kingdom",
+     "sei oukoku hen"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues after Season 4."
+   },
+   {
+    "m": [
+     "fushisha no ou",
+     "shikkoku no eiyuu",
+     "the undead king",
+     "the dark hero",
+     "the dark warrior"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Skippable",
+    "note": "Compilation movie retelling the TV series."
+   }
+  ]
+ },
+ {
+  "slug": "slime",
+  "name": "That Time I Got Reincarnated as a Slime",
+  "aka": "Tensei shitara Slime Datta Ken Tensura",
+  "search": "Tensei shitara Slime Datta Ken",
+  "blurb": "Seasons in release order. The movie Scarlet Bond and the Slime Diaries spin-off are optional.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "scarlet bond",
+     "guren no kizuna"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story. Watch after Season 2."
+   },
+   {
+    "m": [
+     "slime diaries",
+     "tensura nikki"
+    ],
+    "tag": "Optional",
+    "note": "Slice-of-life spin-off. Best after Season 2."
+   },
+   {
+    "m": [
+     "visions of coleus",
+     "coleus no yume"
+    ],
+    "tag": "Optional",
+    "note": "OVA side story."
+   }
+  ]
+ },
+ {
+  "slug": "konosuba",
+  "name": "KonoSuba",
+  "aka": "Kono Subarashii Sekai ni Shukufuku wo",
+  "search": "Kono Subarashii Sekai ni Shukufuku wo!",
+  "blurb": "Season 1, Season 2, the movie Legend of Crimson, then Season 3. The Megumin spin-off is optional.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "legend of crimson",
+     "kurenai densetsu"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues after Season 2; watch before Season 3."
+   },
+   {
+    "m": [
+     "explosion on this wonderful world",
+     "bakuen wo"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Prequel spin-off about Megumin. Best after Season 2."
+   }
+  ]
+ },
+ {
+  "slug": "made-in-abyss",
+  "name": "Made in Abyss",
+  "search": "Made in Abyss",
+  "blurb": "Season 1, the movie Dawn of the Deep Soul, then Season 2 (The Golden City of the Scorching Sun). The first two movies only recap Season 1.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "dawn of the deep soul",
+     "fukaki tamashii no reimei"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues right after Season 1. Don't skip it."
+   },
+   {
+    "m": [
+     "journey s dawn",
+     "tabidachi no yoake",
+     "wandering twilight",
+     "hourou suru tasogare"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Skippable",
+    "note": "Recap of Season 1."
+   },
+   {
+    "m": [
+     "golden city of the scorching sun",
+     "retsujitsu no ougonkyou"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Season 2. Comes after Dawn of the Deep Soul."
+   }
+  ]
+ },
+ {
+  "slug": "kaguya-sama",
+  "name": "Kaguya-sama: Love is War",
+  "search": "Kaguya-sama wa Kokurasetai",
+  "blurb": "Seasons 1–3, then the movie The First Kiss That Never Ends.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "first kiss that never ends",
+     "first kiss wa owaranai"
+    ],
+    "tag": "Essential",
+    "note": "Continues after Season 3."
+   }
+  ]
+ },
+ {
+  "slug": "chainsaw-man",
+  "name": "Chainsaw Man",
+  "search": "Chainsaw Man",
+  "blurb": "Season 1, then the movie Reze Arc.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "reze"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues right after Season 1."
+   }
+  ]
+ },
+ {
+  "slug": "psycho-pass",
+  "name": "Psycho-Pass",
+  "search": "Psycho-Pass",
+  "blurb": "Season 1, Season 2, the movie, Sinners of the System, Providence, Season 3, then First Inspector.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "psycho pass the movie",
+     "gekijouban psycho pass"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Watch after Season 2."
+   },
+   {
+    "m": [
+     "sinners of the system"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Three films after the movie. Case 2 is a prequel about Sugo."
+   },
+   {
+    "m": [
+     "providence"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Set between the movie and Season 3. Fine to watch before or after Season 3."
+   },
+   {
+    "m": [
+     "first inspector"
+    ],
+    "tag": "Essential",
+    "note": "Finale of Season 3."
+   }
+  ]
+ },
+ {
+  "slug": "cowboy-bebop",
+  "name": "Cowboy Bebop",
+  "search": "Cowboy Bebop",
+  "blurb": "The TV series, plus the movie Knockin' on Heaven's Door, which is set between episodes 22 and 23.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "knockin on heaven s door",
+     "tengoku no tobira"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Set between episodes 22 and 23, but best watched after the whole series."
+   }
+  ]
+ },
+ {
+  "slug": "clannad",
+  "name": "Clannad",
+  "search": "Clannad",
+  "blurb": "Clannad, then Clannad After Story. The 2007 movie is a separate, shorter adaptation.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "clannad"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "after story"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Direct continuation. Essential."
+   },
+   {
+    "eq": [
+     "clannad"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "2007 film by a different studio. Separate, shorter adaptation."
+   },
+   {
+    "m": [
+     "tomoyo chapter",
+     "tomoyo hen",
+     "kyou chapter",
+     "kyou hen"
+    ],
+    "tag": "Optional",
+    "note": "What-if story about another route. Best after the first season."
+   }
+  ]
+ },
+ {
+  "slug": "gurren-lagann",
+  "name": "Gurren Lagann",
+  "aka": "Tengen Toppa",
+  "search": "Tengen Toppa Gurren Lagann",
+  "blurb": "The TV series is the story. The two movies retell it with new footage.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "childhood s end",
+     "guren hen"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Retells the first half with new footage. Watch after the series."
+   },
+   {
+    "m": [
+     "the lights in the sky are stars",
+     "lagann hen"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Retells the second half with a new final battle. Watch after the series."
+   }
+  ]
+ },
+ {
+  "slug": "madoka",
+  "name": "Puella Magi Madoka Magica",
+  "search": "Mahou Shoujo Madoka Magica",
+  "blurb": "The TV series, then the movie Rebellion. The first two movies recap the TV series.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "beginnings",
+     "hajimari no monogatari",
+     "eternal",
+     "eien no monogatari"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Skippable",
+    "note": "Recap of the TV series."
+   },
+   {
+    "m": [
+     "rebellion",
+     "hangyaku no monogatari"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "New story after the TV series."
+   },
+   {
+    "m": [
+     "walpurgis no kaiten",
+     "walpurgisnacht rising"
+    ],
+    "tag": "Essential",
+    "note": "Continues after Rebellion."
+   },
+   {
+    "m": [
+     "magia record"
+    ],
+    "tag": "Optional",
+    "note": "Spin-off in the same world."
+   }
+  ]
+ },
+ {
+  "slug": "tokyo-ghoul",
+  "name": "Tokyo Ghoul",
+  "search": "Tokyo Ghoul",
+  "blurb": "Season 1, √A, then :re. √A takes its own route, and :re follows the manga instead.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "tokyo ghoul a",
+     "tokyo ghoul root a"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Leaves the manga for its own story. :re continues from the manga, not from √A."
+   },
+   {
+    "m": [
+     "pinto",
+     "jack"
+    ],
+    "f": [
+     "OVA"
+    ],
+    "tag": "Optional",
+    "note": "Prequel OVA."
+   }
+  ]
+ },
+ {
+  "slug": "macross",
+  "name": "Macross",
+  "search": "Super Dimension Fortress Macross",
+  "blurb": "Release order works well: the original, Macross Plus, Macross 7, Frontier and Delta. Macross Zero is a prequel best saved for after the original.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "do you remember love",
+     "ai oboete imasu ka"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Movie retelling of the original series, treated as an in-universe film. Watch after the series."
+   },
+   {
+    "m": [
+     "macross zero"
+    ],
+    "tag": "Optional",
+    "note": "Prequel set before the original series. Best after it."
+   },
+   {
+    "m": [
+     "macross plus"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "macross 7"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "macross frontier"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "macross delta"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   }
+  ]
+ },
+ {
+  "slug": "rurouni-kenshin",
+  "name": "Rurouni Kenshin",
+  "search": "Rurouni Kenshin",
+  "blurb": "Two adaptations: the 1996 series and the 2023 remake. Trust & Betrayal is the prequel OVA about Kenshin's past.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "trust betrayal",
+     "tsuioku hen"
+    ],
+    "f": [
+     "OVA"
+    ],
+    "tag": "Essential",
+    "note": "Kenshin's past. Best after the 1996 series' Kyoto arc."
+   },
+   {
+    "m": [
+     "rurouni kenshin 2023",
+     "meiji kenkaku romantan 2023"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2023 remake that follows the manga more closely. Watch this or the 1996 series."
+   },
+   {
+    "m": [
+     "reflection",
+     "seisou hen"
+    ],
+    "f": [
+     "OVA"
+    ],
+    "tag": "Optional",
+    "note": "Epilogue OVA set after the manga's story."
+   }
+  ]
+ },
+ {
+  "slug": "trigun",
+  "name": "Trigun",
+  "search": "Trigun",
+  "blurb": "Trigun (1998) and Trigun Stampede (2023) are separate adaptations. Badlands Rumble is a side story to the 1998 series.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "stampede"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2023 reboot with a new take on the story. Watch on its own."
+   },
+   {
+    "m": [
+     "badlands rumble"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Side story for the 1998 series."
+   }
+  ]
+ },
+ {
+  "slug": "hellsing",
+  "name": "Hellsing",
+  "search": "Hellsing Ultimate",
+  "blurb": "Watch Hellsing Ultimate, the full adaptation. The 2001 TV series leaves the manga early.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "hellsing ultimate"
+    ],
+    "tag": "Essential",
+    "note": "Full adaptation of the manga. Start here."
+   },
+   {
+    "eq": [
+     "hellsing"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2001 series with its own original ending."
+   },
+   {
+    "m": [
+     "the dawn"
+    ],
+    "tag": "Optional",
+    "note": "Short prequel."
+   }
+  ]
+ },
+ {
+  "slug": "berserk",
+  "name": "Berserk",
+  "search": "Berserk",
+  "blurb": "The 1997 series or the Golden Age Arc movies tell the first arc; the 2016 series continues after the movies.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "berserk",
+     "kenpuu denki berserk"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "1997 series: the Golden Age arc. The best-loved version, but it stops before the Eclipse's aftermath."
+   },
+   {
+    "m": [
+     "golden age arc",
+     "ougon jidai hen"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Movie trilogy covering the same arc; leads into the 2016 series."
+   },
+   {
+    "m": [
+     "memorial edition"
+    ],
+    "tag": "Alternate",
+    "note": "TV re-edit of the Golden Age Arc movies with extra scenes."
+   },
+   {
+    "m": [
+     "berserk 2016",
+     "berserk 2017"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Continues after the Golden Age arc."
+   }
+  ]
+ },
+ {
+  "slug": "violet-evergarden",
+  "name": "Violet Evergarden",
+  "search": "Violet Evergarden",
+  "blurb": "The TV series, the side story Eternity and the Auto Memory Doll, then the final movie.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "eternity and the auto memory doll",
+     "eien to jidou shuki ningyou"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Side story set after the TV series."
+   },
+   {
+    "m": [
+     "violet evergarden the movie",
+     "violet evergarden movie"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "The finale. Watch last."
+   }
+  ]
+ },
+ {
+  "slug": "toaru",
+  "name": "A Certain Magical Index / Railgun",
+  "aka": "Toaru Majutsu no Index Kagaku no Railgun",
+  "search": "Toaru Majutsu no Index",
+  "blurb": "Two series in the same city that overlap in time. Release order works best: Index, Railgun, Index II, Railgun S, Index III, Railgun T.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "a certain magical index",
+     "toaru majutsu no index"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "eq": [
+     "a certain scientific railgun",
+     "toaru kagaku no railgun"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Spin-off starring Mikoto. Watch after Index Season 1."
+   },
+   {
+    "m": [
+     "accelerator"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Spin-off about Accelerator, set after Index III."
+   },
+   {
+    "m": [
+     "miracle of endymion"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Side story. Best after Index II."
+   }
+  ]
+ },
+ {
+  "slug": "danmachi",
+  "name": "DanMachi",
+  "aka": "Is It Wrong to Try to Pick Up Girls in a Dungeon",
+  "search": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka",
+  "blurb": "Seasons in order. Sword Oratoria shows Season 1's events from Ais's side, and the movie Arrow of the Orion is a side story.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "sword oratoria"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Runs alongside Season 1 from Ais's point of view. Watch after Season 1."
+   },
+   {
+    "m": [
+     "arrow of the orion",
+     "orion no ya"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original side story. Watch after Season 1."
+   }
+  ]
+ },
+ {
+  "slug": "fruits-basket",
+  "name": "Fruits Basket",
+  "search": "Fruits Basket (2019)",
+  "blurb": "Watch the 2019 series (three seasons), then the movie Prelude. The 2001 series is an older, partial adaptation.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "fruits basket 2019",
+     "fruits basket 1st season"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Full adaptation. Start here."
+   },
+   {
+    "m": [
+     "fruits basket 2nd season",
+     "fruits basket season 2"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "fruits basket the final",
+     "fruits basket final"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "prelude"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Tohru's parents' story, plus an epilogue. Watch after The Final."
+   },
+   {
+    "eq": [
+     "fruits basket"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2001 series covering only the early story, with its own ending."
+   }
+  ]
+ },
+ {
+  "slug": "higurashi",
+  "name": "Higurashi: When They Cry",
+  "search": "Higurashi no Naku Koro ni",
+  "blurb": "The 2006 series, then Kai. Gou (2020) looks like a remake but is a sequel, so watch it after Kai, then Sotsu.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "higurashi when they cry",
+     "higurashi no naku koro ni"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "The question arcs."
+   },
+   {
+    "m": [
+     "kai"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "The answer arcs."
+   },
+   {
+    "m": [
+     "rei"
+    ],
+    "f": [
+     "OVA"
+    ],
+    "tag": "Optional",
+    "note": "Extra arcs after Kai."
+   },
+   {
+    "m": [
+     "gou"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "A sequel disguised as a remake. Watch after the original."
+   },
+   {
+    "m": [
+     "sotsu"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Answers Gou."
+   }
+  ]
+ },
+ {
+  "slug": "black-clover",
+  "name": "Black Clover",
+  "search": "Black Clover",
+  "blurb": "The TV series, then the movie Sword of the Wizard King and the new season.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "sword of the wizard king",
+     "mahou tei no ken"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story. Watch after the first TV series (episode 170)."
+   }
+  ]
+ },
+ {
+  "slug": "mushishi",
+  "name": "Mushishi",
+  "search": "Mushishi",
+  "blurb": "Season 1, the special Hihamukage, The Next Chapter (two parts), then the movie Bell Droplets.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "hihamukage"
+    ],
+    "tag": "Essential",
+    "note": "Watch before The Next Chapter."
+   },
+   {
+    "m": [
+     "odoro no michi",
+     "path of thorns"
+    ],
+    "tag": "Essential",
+    "note": "Special between the two parts of The Next Chapter."
+   },
+   {
+    "m": [
+     "suzu no shizuku",
+     "bell droplets"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "The finale. Watch last."
+   }
+  ]
+ },
+ {
+  "slug": "bunny-girl",
+  "name": "Rascal Does Not Dream",
+  "aka": "Seishun Buta Yarou Bunny Girl Senpai",
+  "search": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+  "blurb": "The TV series, then the movie Dreaming Girl, then the later movies and the new series.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "dreaming girl",
+     "yumemiru shoujo"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues the TV series' last story. Don't skip it."
+   },
+   {
+    "m": [
+     "sister venturing out",
+     "odekake sister"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Follows Dreaming Girl."
+   },
+   {
+    "m": [
+     "knapsack kid",
+     "randoseru girl"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Follows Sister Venturing Out."
+   }
+  ]
+ },
+ {
+  "slug": "k-on",
+  "name": "K-On!",
+  "search": "K-On!",
+  "blurb": "Season 1, Season 2 (K-On!!), then the movie.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "k on movie",
+     "eiga k on"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Set near the end of Season 2. Watch after it."
+   }
+  ]
+ },
+ {
+  "slug": "shaman-king",
+  "name": "Shaman King",
+  "search": "Shaman King",
+  "blurb": "Two adaptations: the 2001 series (its own ending) and the 2021 series (the full story). Watch the 2021 one if you only watch one.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "shaman king 2021"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Complete adaptation. Start here."
+   },
+   {
+    "eq": [
+     "shaman king"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2001 series with an original ending."
+   },
+   {
+    "m": [
+     "flowers"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Sequel about Hana, Yoh's son."
+   }
+  ]
+ },
+ {
+  "slug": "urusei-yatsura",
+  "name": "Urusei Yatsura",
+  "search": "Urusei Yatsura",
+  "blurb": "The 1981 series and the 2022 remake are separate adaptations. Beautiful Dreamer is the famous movie.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "urusei yatsura 2022"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2022 remake. Watch this or the 1981 series."
+   },
+   {
+    "m": [
+     "beautiful dreamer"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Mamoru Oshii's classic standalone film."
+   }
+  ]
+ },
+ {
+  "slug": "dr-stone",
+  "name": "Dr. Stone",
+  "search": "Dr. Stone",
+  "blurb": "Seasons in order, with the special Ryusui between Season 2 and Season 3.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "ryusui",
+     "ryuusui"
+    ],
+    "tag": "Essential",
+    "note": "Watch after Season 2, before Season 3."
+   }
+  ]
+ },
+ {
+  "slug": "sailor-moon",
+  "name": "Sailor Moon",
+  "search": "Bishoujo Senshi Sailor Moon",
+  "blurb": "The 1992 series and its sequels (R, S, SuperS, Sailor Stars), or Sailor Moon Crystal, which follows the manga more closely.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "sailor moon crystal"
+    ],
+    "tag": "Alternate",
+    "note": "2014 remake following the manga, continued in the Eternal and Cosmos movies."
+   },
+   {
+    "m": [
+     "sailor moon eternal",
+     "sailor moon cosmos"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "Continues Sailor Moon Crystal."
+   }
+  ]
+ },
+ {
+  "slug": "digimon",
+  "name": "Digimon Adventure",
+  "search": "Digimon Adventure",
+  "blurb": "Adventure, Adventure 02, the tri. films, Last Evolution Kizuna, then 02: The Beginning. The 2020 Adventure is a reboot.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "digimon adventure"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "The 1999 series."
+   },
+   {
+    "m": [
+     "digimon adventure 02"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "digimon adventure tri"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Six films with the original kids as teens."
+   },
+   {
+    "m": [
+     "last evolution kizuna"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Follows tri."
+   },
+   {
+    "m": [
+     "02 the beginning"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Follows Last Evolution Kizuna."
+   },
+   {
+    "m": [
+     "digimon adventure 2020"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "Reboot with a different story."
+   }
+  ]
+ },
+ {
+  "slug": "inuyasha",
+  "name": "Inuyasha",
+  "search": "Inuyasha",
+  "blurb": "The TV series, then The Final Act, which finishes the story. Yashahime is a sequel about the next generation.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "the final act",
+     "kanketsu hen"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Picks up after the first series and finishes the story."
+   },
+   {
+    "m": [
+     "yashahime"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Sequel about the next generation."
+   }
+  ]
+ },
+ {
+  "slug": "hajime-no-ippo",
+  "name": "Hajime no Ippo",
+  "search": "Hajime no Ippo",
+  "blurb": "The first series, the Champion Road special, the Mashiba vs. Kimura OVA, then New Challenger and Rising.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "champion road"
+    ],
+    "tag": "Essential",
+    "note": "Watch after the first series."
+   },
+   {
+    "m": [
+     "mashiba vs kimura",
+     "mashiba vs kimura"
+    ],
+    "f": [
+     "OVA"
+    ],
+    "tag": "Essential",
+    "note": "Watch after Champion Road, before New Challenger."
+   },
+   {
+    "m": [
+     "new challenger"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   },
+   {
+    "m": [
+     "rising"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   }
+  ]
+ },
+ {
+  "slug": "kurokos-basketball",
+  "name": "Kuroko's Basketball",
+  "aka": "Kuroko no Basket",
+  "search": "Kuroko no Basket",
+  "blurb": "Seasons 1–3, then the movie Last Game. The other movies recap the seasons.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "last game"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Continues after Season 3."
+   },
+   {
+    "m": [
+     "winter cup"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Skippable",
+    "note": "Compilation retelling the TV series."
+   }
+  ]
+ },
+ {
+  "slug": "assassination-classroom",
+  "name": "Assassination Classroom",
+  "search": "Ansatsu Kyoushitsu",
+  "blurb": "Season 1, then Season 2. The movie 365 Days mostly recaps the series.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "365 days",
+     "365 nichi no jikan"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Skippable",
+    "note": "Mostly a recap. Watch after Season 2 if you want the short epilogue."
+   }
+  ]
+ },
+ {
+  "slug": "no-game-no-life",
+  "name": "No Game No Life",
+  "search": "No Game No Life",
+  "blurb": "The TV series, then the prequel movie Zero.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "no game no life zero"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Prequel set 6,000 years earlier. Watch after the series."
+   }
+  ]
+ },
+ {
+  "slug": "bungo-stray-dogs",
+  "name": "Bungo Stray Dogs",
+  "search": "Bungou Stray Dogs",
+  "blurb": "Seasons in order, with the movie Dead Apple between Season 2 and Season 3.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "dead apple"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Watch after Season 2, before Season 3."
+   },
+   {
+    "m": [
+     "wan"
+    ],
+    "tag": "Optional",
+    "note": "Chibi comedy spin-off."
+   }
+  ]
+ },
+ {
+  "slug": "quintuplets",
+  "name": "The Quintessential Quintuplets",
+  "aka": "Go-Toubun no Hanayome",
+  "search": "5-toubun no Hanayome",
+  "blurb": "Season 1, Season 2, then the movie, which is the ending. The later specials come after it.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "quintessential quintuplets movie",
+     "5 toubun no hanayome movie",
+     "go toubun no hanayome movie"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "The ending. Watch after Season 2."
+   }
+  ]
+ },
+ {
+  "slug": "fairy-tail",
+  "name": "Fairy Tail",
+  "search": "Fairy Tail",
+  "blurb": "The 2009 series, the 2014 series, the Final Series, then the sequel 100 Years Quest.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "100 years quest",
+     "100 nen quest"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential",
+    "note": "Sequel after the Final Series."
+   },
+   {
+    "m": [
+     "phoenix priestess",
+     "houou no miko",
+     "dragon cry"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story outside the series."
+   }
+  ]
+ },
+ {
+  "slug": "magi",
+  "name": "Magi",
+  "search": "Magi: The Labyrinth of Magic",
+  "blurb": "The Labyrinth of Magic, then The Kingdom of Magic. Adventure of Sinbad is a prequel spin-off.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "adventure of sinbad",
+     "sinbad no bouken"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Prequel about Sinbad. Best after The Kingdom of Magic."
+   }
+  ]
+ },
+ {
+  "slug": "seven-deadly-sins",
+  "name": "The Seven Deadly Sins",
+  "aka": "Nanatsu no Taizai",
+  "search": "Nanatsu no Taizai",
+  "blurb": "Seasons in release order. The movies are side stories.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "prisoners of the sky",
+     "tenkuu no torawarebito"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story. Watch after Season 2."
+   },
+   {
+    "m": [
+     "cursed by light",
+     "hikari ni norowareshi mono tachi"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Epilogue. Watch after the final season."
+   },
+   {
+    "m": [
+     "four knights of the apocalypse",
+     "mokushiroku no yonkishi"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Optional",
+    "note": "Sequel about the next generation."
+   }
+  ]
+ },
+ {
+  "slug": "mob-psycho",
+  "name": "Mob Psycho 100",
+  "search": "Mob Psycho 100",
+  "blurb": "Seasons 1–3 in order. The Reigen special is optional.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "reigen"
+    ],
+    "tag": "Optional",
+    "note": "Special about Reigen. Watch after Season 1."
+   }
+  ]
+ },
+ {
+  "slug": "spy-x-family",
+  "name": "Spy x Family",
+  "search": "Spy x Family",
+  "blurb": "Seasons in order. The movie Code: White is an original side story.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "code white"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story. Watch after Season 1."
+   }
+  ]
+ },
+ {
+  "slug": "mushoku-tensei",
+  "name": "Mushoku Tensei",
+  "search": "Mushoku Tensei",
+  "blurb": "Seasons in order, each in two parts. The specials fit between parts.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "eris the goblin slayer",
+     "eris goblin slayer"
+    ],
+    "tag": "Optional",
+    "note": "Side story. Watch after Season 1 Part 2."
+   },
+   {
+    "m": [
+     "guardian fitz"
+    ],
+    "tag": "Optional",
+    "note": "Prologue to Season 2. Watch before it."
+   }
+  ]
+ },
+ {
+  "slug": "frieren",
+  "name": "Frieren",
+  "search": "Sousou no Frieren",
+  "blurb": "Season 1, then Season 2. Release order is the story order.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "frieren beyond journey s end",
+     "sousou no frieren"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   }
+  ]
+ },
+ {
+  "slug": "vinland-saga",
+  "name": "Vinland Saga",
+  "search": "Vinland Saga",
+  "blurb": "Season 1, then Season 2. Release order is the story order.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "vinland saga"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Essential"
+   }
+  ]
+ },
+ {
+  "slug": "natsume",
+  "name": "Natsume's Book of Friends",
+  "aka": "Natsume Yuujinchou",
+  "search": "Natsume Yuujinchou",
+  "blurb": "Seasons in release order, mostly standalone episodes. The movie Ephemeral Bond fits after Season 6.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "ephemeral bond",
+     "utsusemi ni musubu"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Watch after Season 6."
+   }
+  ]
+ },
+ {
+  "slug": "saiki",
+  "name": "The Disastrous Life of Saiki K.",
+  "aka": "Saiki Kusuo no Psi Nan",
+  "search": "Saiki Kusuo no Psi Nan",
+  "blurb": "Season 1, Season 2, the short Final Arc, then Reawakened.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "kanketsu hen",
+     "final arc"
+    ],
+    "tag": "Essential",
+    "note": "Watch after Season 2."
+   },
+   {
+    "m": [
+     "reawakened",
+     "saikidou hen"
+    ],
+    "tag": "Essential",
+    "note": "Follows the Final Arc."
+   }
+  ]
+ },
+ {
+  "slug": "spice-and-wolf",
+  "name": "Spice and Wolf",
+  "aka": "Ookami to Koushinryou",
+  "search": "Ookami to Koushinryou",
+  "blurb": "The 2008 series and its second season, or the 2024 remake (Merchant Meets the Wise Wolf), which retells and goes further.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "merchant meets the wise wolf"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "2024 remake covering more of the story. Watch this or the 2008 series."
+   }
+  ]
+ },
+ {
+  "slug": "initial-d",
+  "name": "Initial D",
+  "search": "Initial D",
+  "blurb": "First through Final Stage in order, with Extra Stage side stories and Fourth Stage after Second and Third.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "extra stage"
+    ],
+    "tag": "Optional",
+    "note": "Side story about the Impact Blue duo. Best after Second Stage."
+   },
+   {
+    "m": [
+     "battle stage"
+    ],
+    "tag": "Skippable",
+    "note": "Compilation of races."
+   },
+   {
+    "m": [
+     "legend 1",
+     "legend 2",
+     "legend 3",
+     "new initial d"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Alternate",
+    "note": "2014–2016 movie retelling of First Stage."
+   }
+  ]
+ },
+ {
+  "slug": "yu-yu-hakusho",
+  "name": "Yu Yu Hakusho",
+  "search": "Yu Yu Hakusho",
+  "blurb": "The TV series is the whole story. The movies and OVAs are optional extras.",
+  "story": false,
+  "items": [
+   {
+    "m": [
+     "poltergeist report",
+     "meikai shitou hen"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Optional",
+    "note": "Original story. Watch after the Dark Tournament arc."
+   }
+  ]
+ },
+ {
+  "slug": "yugioh",
+  "name": "Yu-Gi-Oh!",
+  "search": "Yu-Gi-Oh! Duel Monsters",
+  "blurb": "Duel Monsters is the main story. The 1998 series is an earlier, separate adaptation, and later series (GX, 5D's and on) are spin-offs.",
+  "story": false,
+  "items": [
+   {
+    "eq": [
+     "yu gi oh",
+     "yu gi oh season 0"
+    ],
+    "f": [
+     "TV"
+    ],
+    "tag": "Alternate",
+    "note": "1998 series by a different studio, often called Season 0."
+   },
+   {
+    "m": [
+     "dark side of dimensions"
+    ],
+    "f": [
+     "MOVIE"
+    ],
+    "tag": "Essential",
+    "note": "Sequel set after Duel Monsters."
+   }
+  ]
+ }
 ]
