@@ -83,6 +83,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .bar{height:8px;border-radius:4px;background:var(--snow);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--good);border-radius:4px}
 .blurb{margin:0;font-size:14px}
+.guide{border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}.guide summary{cursor:pointer;font-weight:600}.guide>div{margin-top:8px}.guide p{margin:2px 0 0;max-width:70ch}
 .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px}
 .seg button{border:0;background:none;font-weight:600;font-size:13px;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer}
@@ -671,6 +672,7 @@ function renderFranchiseInner() {
   $("out").innerHTML = `<div class="head panel">
       <div><div class="label">Watch order</div><h2>${esc(fr ? fr.F.name : root.title)}</h2></div>
       ${fr && fr.F.blurb ? `<p class="blurb">${esc(fr.F.blurb)}</p>` : ""}
+      ${fr && fr.F.guide && fr.F.guide.length ? `<details class="guide"${store.get("wo:guide", true) ? " open" : ""}><summary>Watch guide</summary>${fr.F.guide.map(([h, t]) => `<div><b>${esc(h)}</b><p>${esc(t)}</p></div>`).join("")}</details>` : ""}
       <div class="facts"><span><b>${count("Essential")}</b> essential</span><span><b>${count("Optional")}</b> optional</span><span><b>${count("Skippable")}</b> skippable</span>${count("Alternate") ? `<span><b>${count("Alternate")}</b> alternate</span>` : ""}<span>Essential: <b>${fmtH(essMin)}</b>${essNoFill < essMin - 30 ? ` (<b>${fmtH(essNoFill)}</b> skipping filler)` : ""}</span><span>Everything: <b>${fmtH(allMin)}</b></span></div>
       ${T && T.entry && ess.length ? `<div><div class="facts" style="margin-bottom:5px"><span>You've finished <b>${essDone} of ${ess.length}</b> essential entries</span></div><div class="bar"><i style="width:${(essDone / ess.length * 100).toFixed(1)}%"></i></div></div>` : ""}
       ${T && T.entry ? planLine(cur.shown) : ""}
@@ -712,6 +714,7 @@ async function openShow(id) {
     $("retry").onclick = () => openShow(id);
   }
 }
+$("out").addEventListener("toggle", ev => { if (ev.target.classList && ev.target.classList.contains("guide")) store.set("wo:guide", ev.target.open); }, true);
 $("out").addEventListener("click", async ev => {
   const o = ev.target.closest("[data-order]"); if (o) { orderMode = o.dataset.order; store.set("wo:order", orderMode); renderFranchise(); return; }
   const vw = ev.target.closest("[data-view]"); if (vw) { viewMode = vw.dataset.view; store.set("wo:view", viewMode); renderFranchise(); return; }
